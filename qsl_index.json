@@ -2494,5 +2494,17 @@
     "red": "ADN",
     "corresponsal": "KQ4CCM",
     "imagen": "qsl/KG4FZG_C936A6.webp"
+  },
+  {
+    "indicativo": "KG4FZG",
+    "codigo": "099261",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:01",
+    "pais": "Guantánamo",
+    "tg": "316487",
+    "red": "ADN",
+    "corresponsal": "KQ4CCM",
+    "imagen": "qsl/KG4FZG_099261.webp"
   }
 ]
