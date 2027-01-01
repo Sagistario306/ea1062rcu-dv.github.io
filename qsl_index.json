@@ -2470,5 +2470,17 @@
     "red": "BM",
     "corresponsal": "N0OGS",
     "imagen": "qsl/EI6HPB_E491BA.webp"
+  },
+  {
+    "indicativo": "EI6HPB",
+    "codigo": "028ACC",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "17:36",
+    "pais": "Irlanda",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "N0OGS",
+    "imagen": "qsl/EI6HPB_028ACC.webp"
   }
 ]
