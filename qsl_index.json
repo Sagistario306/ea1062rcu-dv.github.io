@@ -1582,5 +1582,17 @@
     "red": "ADN",
     "corresponsal": "F6KCE",
     "imagen": "qsl/F4HBA_881A5E.webp"
+  },
+  {
+    "indicativo": "F6KCE",
+    "codigo": "BCC259",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "07:30",
+    "pais": "Francia",
+    "tg": "20899",
+    "red": "ADN",
+    "corresponsal": "F4HBA",
+    "imagen": "qsl/F6KCE_BCC259.webp"
   }
 ]
