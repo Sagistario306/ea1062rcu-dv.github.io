@@ -1234,5 +1234,17 @@
     "red": "BM",
     "corresponsal": "XE2LVM",
     "imagen": "qsl/JH1OPA_B446B3.webp"
+  },
+  {
+    "indicativo": "JH1OPA",
+    "codigo": "606441",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:43",
+    "pais": "Japón",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE2LVM",
+    "imagen": "qsl/JH1OPA_606441.webp"
   }
 ]
