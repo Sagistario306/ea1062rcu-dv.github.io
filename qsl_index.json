@@ -1282,5 +1282,17 @@
     "red": "BM",
     "corresponsal": "EA8AJC",
     "imagen": "qsl/EA4CZR_B8FE54.webp"
+  },
+  {
+    "indicativo": "EA4CZR",
+    "codigo": "C504B8",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:54",
+    "pais": "España",
+    "tg": "21438",
+    "red": "BM",
+    "corresponsal": "EA8AJC",
+    "imagen": "qsl/EA4CZR_C504B8.webp"
   }
 ]
