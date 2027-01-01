@@ -1834,5 +1834,17 @@
     "red": "ADN",
     "corresponsal": "IZ6YYA",
     "imagen": "qsl/IW6NBX_B7116C.webp"
+  },
+  {
+    "indicativo": "IW6NBX",
+    "codigo": "EA19ED",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:01",
+    "pais": "Italia",
+    "tg": "22269",
+    "red": "ADN",
+    "corresponsal": "IZ6YYA",
+    "imagen": "qsl/IW6NBX_EA19ED.webp"
   }
 ]
