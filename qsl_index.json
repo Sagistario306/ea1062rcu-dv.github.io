@@ -2146,5 +2146,17 @@
     "red": "BM",
     "corresponsal": "OZ2AK",
     "imagen": "qsl/OZ9RF_C99CBA.webp"
+  },
+  {
+    "indicativo": "5B4ATS",
+    "codigo": "1287D8",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:38",
+    "pais": "Chipre",
+    "tg": "20208",
+    "red": "BM",
+    "corresponsal": "SA7SVR",
+    "imagen": "qsl/5B4ATS_1287D8.webp"
   }
 ]
