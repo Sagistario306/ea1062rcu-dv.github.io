@@ -1654,5 +1654,17 @@
     "red": "ADN",
     "corresponsal": "I7STE",
     "imagen": "qsl/IZ7EXI_B91F5A.webp"
+  },
+  {
+    "indicativo": "I7STE",
+    "codigo": "E29ED9",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:16",
+    "pais": "Italia",
+    "tg": "22273",
+    "red": "ADN",
+    "corresponsal": "IZ7EXI",
+    "imagen": "qsl/I7STE_E29ED9.webp"
   }
 ]
