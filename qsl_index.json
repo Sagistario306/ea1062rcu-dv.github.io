@@ -2074,5 +2074,17 @@
     "red": "ADN",
     "corresponsal": "ON4AIM",
     "imagen": "qsl/ON7TGN_6A7048.webp"
+  },
+  {
+    "indicativo": "ON7TGN",
+    "codigo": "EB3F52",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:46",
+    "pais": "Bélgica",
+    "tg": "2061",
+    "red": "ADN",
+    "corresponsal": "ON4AIM",
+    "imagen": "qsl/ON7TGN_EB3F52.webp"
   }
 ]
