@@ -2266,5 +2266,17 @@
     "red": "BM",
     "corresponsal": "BA4SRJ",
     "imagen": "qsl/BV7SQ_EA18A7.webp"
+  },
+  {
+    "indicativo": "9M2RTX",
+    "codigo": "18AAFC",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "13:53",
+    "pais": "Malasia",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BA4SRJ",
+    "imagen": "qsl/9M2RTX_18AAFC.webp"
   }
 ]
