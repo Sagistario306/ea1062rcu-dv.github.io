@@ -2422,5 +2422,17 @@
     "red": "BM",
     "corresponsal": "SP9OKQ",
     "imagen": "qsl/HF5TON_4566F5.webp"
+  },
+  {
+    "indicativo": "HF5TON",
+    "codigo": "F7F06B",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "16:35",
+    "pais": "Polonia",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SP9OKQ",
+    "imagen": "qsl/HF5TON_F7F06B.webp"
   }
 ]
