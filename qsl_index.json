@@ -2506,5 +2506,17 @@
     "red": "ADN",
     "corresponsal": "KQ4CCM",
     "imagen": "qsl/KG4FZG_099261.webp"
+  },
+  {
+    "indicativo": "E73BI",
+    "codigo": "AE2DDB",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:25",
+    "pais": "Bosnia",
+    "tg": "218037",
+    "red": "BM",
+    "corresponsal": "E73EAN",
+    "imagen": "qsl/E73BI_AE2DDB.webp"
   }
 ]
