@@ -298,5 +298,17 @@
     "red": "BM",
     "corresponsal": "XE2LVM",
     "imagen": "qsl/XE1LAB_703AE1.webp"
+  },
+  {
+    "indicativo": "XE1LAB",
+    "codigo": "568E7D",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:41",
+    "pais": "México",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE2LVM",
+    "imagen": "qsl/XE1LAB_568E7D.webp"
   }
 ]
