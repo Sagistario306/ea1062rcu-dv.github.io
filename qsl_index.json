@@ -1390,5 +1390,17 @@
     "red": "BM",
     "corresponsal": "XE1PCA",
     "imagen": "qsl/EA1KDD_7486AA.webp"
+  },
+  {
+    "indicativo": "S56BWZ",
+    "codigo": "6395CE",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "05:09",
+    "pais": "Eslovenia",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S56BWT",
+    "imagen": "qsl/S56BWZ_6395CE.webp"
   }
 ]
