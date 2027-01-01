@@ -2542,5 +2542,17 @@
     "red": "BM",
     "corresponsal": "E73BI",
     "imagen": "qsl/9A3SDB_4DCB8B.webp"
+  },
+  {
+    "indicativo": "9A3SDB",
+    "codigo": "1A5460",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:48",
+    "pais": "Croacia",
+    "tg": "218037",
+    "red": "BM",
+    "corresponsal": "E73BI",
+    "imagen": "qsl/9A3SDB_1A5460.webp"
   }
 ]
