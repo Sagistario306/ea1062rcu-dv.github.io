@@ -1294,5 +1294,17 @@
     "red": "BM",
     "corresponsal": "EA8AJC",
     "imagen": "qsl/EA4CZR_C504B8.webp"
+  },
+  {
+    "indicativo": "DU1SH",
+    "codigo": "C88534",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "02:07",
+    "pais": "Filipinas",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "JA2TNS",
+    "imagen": "qsl/DU1SH_C88534.webp"
   }
 ]
