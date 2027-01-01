@@ -478,5 +478,17 @@
     "red": "BM",
     "corresponsal": "LU8HPA",
     "imagen": "qsl/LU8HLB_5159E1.webp"
+  },
+  {
+    "indicativo": "LU8HLB",
+    "codigo": "515D17",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:12",
+    "pais": "Argentina",
+    "tg": "72205",
+    "red": "BM",
+    "corresponsal": "LU8HPA",
+    "imagen": "qsl/LU8HLB_515D17.webp"
   }
 ]
