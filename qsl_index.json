@@ -2134,5 +2134,17 @@
     "red": "BM",
     "corresponsal": "OZ2AK",
     "imagen": "qsl/OZ9RF_13CC62.webp"
+  },
+  {
+    "indicativo": "OZ9RF",
+    "codigo": "C99CBA",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:10",
+    "pais": "Dinamarca",
+    "tg": "238",
+    "red": "BM",
+    "corresponsal": "OZ2AK",
+    "imagen": "qsl/OZ9RF_C99CBA.webp"
   }
 ]
