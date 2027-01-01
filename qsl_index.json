@@ -178,5 +178,17 @@
     "red": "BM",
     "corresponsal": "EA4HXS",
     "imagen": "qsl/EA8AJC_D25427.webp"
+  },
+  {
+    "indicativo": "EA8AJC",
+    "codigo": "9CA76B",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:39",
+    "pais": "España",
+    "tg": "21438",
+    "red": "BM",
+    "corresponsal": "EA4HXS",
+    "imagen": "qsl/EA8AJC_9CA76B.webp"
   }
 ]
