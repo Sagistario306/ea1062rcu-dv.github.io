@@ -1054,5 +1054,17 @@
     "red": "BM",
     "corresponsal": "EB4DDE",
     "imagen": "qsl/HJ7SEB_6F2770.webp"
+  },
+  {
+    "indicativo": "K0EHT",
+    "codigo": "77EC68",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "N7ZLP",
+    "imagen": "qsl/K0EHT_77EC68.webp"
   }
 ]
