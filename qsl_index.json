@@ -1378,5 +1378,17 @@
     "red": "BM",
     "corresponsal": "XE1PCA",
     "imagen": "qsl/EA1KDD_B6CEA0.webp"
+  },
+  {
+    "indicativo": "EA1KDD",
+    "codigo": "7486AA",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "04:46",
+    "pais": "España",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE1PCA",
+    "imagen": "qsl/EA1KDD_7486AA.webp"
   }
 ]
