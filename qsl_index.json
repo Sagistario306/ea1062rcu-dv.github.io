@@ -970,5 +970,17 @@
     "red": "BM",
     "corresponsal": "PA1DL",
     "imagen": "qsl/DO1YE_0DA84F.webp"
+  },
+  {
+    "indicativo": "DO1YE",
+    "codigo": "2D2214",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Alemania",
+    "tg": "26242",
+    "red": "BM",
+    "corresponsal": "PA1DL",
+    "imagen": "qsl/DO1YE_2D2214.webp"
   }
 ]
