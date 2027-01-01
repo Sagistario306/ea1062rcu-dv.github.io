@@ -466,5 +466,17 @@
     "red": "ADN",
     "corresponsal": "HP3HJG",
     "imagen": "qsl/HP1DBK_688F15.webp"
+  },
+  {
+    "indicativo": "LU8HLB",
+    "codigo": "5159E1",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:12",
+    "pais": "Argentina",
+    "tg": "72205",
+    "red": "BM",
+    "corresponsal": "LU8HPA",
+    "imagen": "qsl/LU8HLB_5159E1.webp"
   }
 ]
