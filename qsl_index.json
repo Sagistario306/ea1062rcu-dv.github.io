@@ -1006,5 +1006,17 @@
     "red": "BM",
     "corresponsal": "HJ7SEB",
     "imagen": "qsl/EB4DDE_04C312.webp"
+  },
+  {
+    "indicativo": "G1ZQC",
+    "codigo": "061043",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Reino Unido",
+    "tg": "95",
+    "red": "BM",
+    "corresponsal": "ZL1FS",
+    "imagen": "qsl/G1ZQC_061043.webp"
   }
 ]
