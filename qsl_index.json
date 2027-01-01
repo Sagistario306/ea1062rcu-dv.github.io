@@ -1870,5 +1870,17 @@
     "red": "ADN",
     "corresponsal": "IW6NBX",
     "imagen": "qsl/IZ6YYA_5A4FB7.webp"
+  },
+  {
+    "indicativo": "SV0XAL",
+    "codigo": "831080",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:02",
+    "pais": "Grecia",
+    "tg": "20222",
+    "red": "ADN",
+    "corresponsal": "SV5SKH",
+    "imagen": "qsl/SV0XAL_831080.webp"
   }
 ]
