@@ -2050,5 +2050,17 @@
     "red": "ADN",
     "corresponsal": "ON7TGN",
     "imagen": "qsl/ON4AIM_342302.webp"
+  },
+  {
+    "indicativo": "ON4AIM",
+    "codigo": "972A34",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:46",
+    "pais": "Bélgica",
+    "tg": "2061",
+    "red": "ADN",
+    "corresponsal": "ON7TGN",
+    "imagen": "qsl/ON4AIM_972A34.webp"
   }
 ]
