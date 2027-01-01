@@ -190,5 +190,17 @@
     "red": "BM",
     "corresponsal": "EA4HXS",
     "imagen": "qsl/EA8AJC_9CA76B.webp"
+  },
+  {
+    "indicativo": "EA4HXS",
+    "codigo": "2C0682",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:39",
+    "pais": "España",
+    "tg": "21438",
+    "red": "BM",
+    "corresponsal": "EA8AJC",
+    "imagen": "qsl/EA4HXS_2C0682.webp"
   }
 ]
