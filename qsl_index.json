@@ -322,5 +322,17 @@
     "red": "BM",
     "corresponsal": "YC0AXC",
     "imagen": "qsl/YC9DN_42F8B2.webp"
+  },
+  {
+    "indicativo": "YC9DN",
+    "codigo": "AB1AF0",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Indonesia",
+    "tg": "510",
+    "red": "BM",
+    "corresponsal": "YC0AXC",
+    "imagen": "qsl/YC9DN_AB1AF0.webp"
   }
 ]
