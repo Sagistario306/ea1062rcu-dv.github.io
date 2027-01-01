@@ -430,5 +430,17 @@
     "red": "BM",
     "corresponsal": "UA1ZQN",
     "imagen": "qsl/UB3EDM_1E3F47.webp"
+  },
+  {
+    "indicativo": "UA1ZQN",
+    "codigo": "314BE1",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:47",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UB3EDM",
+    "imagen": "qsl/UA1ZQN_314BE1.webp"
   }
 ]
