@@ -1990,5 +1990,17 @@
     "red": "BM",
     "corresponsal": "HA7MI",
     "imagen": "qsl/HA7BJA_E0479B.webp"
+  },
+  {
+    "indicativo": "HH2WPC",
+    "codigo": "082099",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:34",
+    "pais": "Haití",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4EJW",
+    "imagen": "qsl/HH2WPC_082099.webp"
   }
 ]
