@@ -1126,5 +1126,17 @@
     "red": "BM",
     "corresponsal": "W1JOP",
     "imagen": "qsl/NN4H_A67212.webp"
+  },
+  {
+    "indicativo": "VK3BCS",
+    "codigo": "2FED43",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Australia",
+    "tg": "5053",
+    "red": "BM",
+    "corresponsal": "M7EWY",
+    "imagen": "qsl/VK3BCS_2FED43.webp"
   }
 ]
