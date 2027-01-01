@@ -1762,5 +1762,17 @@
     "red": "BM",
     "corresponsal": "F4IMV",
     "imagen": "qsl/F4ALT_194E28.webp"
+  },
+  {
+    "indicativo": "F4ALT",
+    "codigo": "41A0D8",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4IMV",
+    "imagen": "qsl/F4ALT_41A0D8.webp"
   }
 ]
