@@ -1558,5 +1558,17 @@
     "red": "BM",
     "corresponsal": "R6OHM",
     "imagen": "qsl/EW8RC_1D04C4.webp"
+  },
+  {
+    "indicativo": "F4HBA",
+    "codigo": "70E5FD",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "07:30",
+    "pais": "Francia",
+    "tg": "20899",
+    "red": "ADN",
+    "corresponsal": "F6KCE",
+    "imagen": "qsl/F4HBA_70E5FD.webp"
   }
 ]
