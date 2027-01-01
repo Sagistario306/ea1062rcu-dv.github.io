@@ -766,5 +766,17 @@
     "red": "BM",
     "corresponsal": "TI4MVV",
     "imagen": "qsl/CE3TKG_B792A0.webp"
+  },
+  {
+    "indicativo": "CT1FUH",
+    "codigo": "6F9ADA",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Portugal",
+    "tg": "268912",
+    "red": "BM",
+    "corresponsal": "CT7APZ",
+    "imagen": "qsl/CT1FUH_6F9ADA.webp"
   }
 ]
