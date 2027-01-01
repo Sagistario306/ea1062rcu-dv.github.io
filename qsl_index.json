@@ -2578,5 +2578,17 @@
     "red": "BM",
     "corresponsal": "DG7KBI",
     "imagen": "qsl/ZL1STAR_E4616D.webp"
+  },
+  {
+    "indicativo": "OE1CJG",
+    "codigo": "7026BD",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "20:03",
+    "pais": "Austria",
+    "tg": "29320",
+    "red": "BM",
+    "corresponsal": "S56BFB",
+    "imagen": "qsl/OE1CJG_7026BD.webp"
   }
 ]
