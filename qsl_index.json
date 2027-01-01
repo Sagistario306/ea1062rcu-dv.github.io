@@ -862,5 +862,17 @@
     "red": "BM",
     "corresponsal": "CE3TKG",
     "imagen": "qsl/TI4MVV_1610B9.webp"
+  },
+  {
+    "indicativo": "W1JOP",
+    "codigo": "DCB5DF",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "3121232",
+    "red": "BM",
+    "corresponsal": "NN4H",
+    "imagen": "qsl/W1JOP_DCB5DF.webp"
   }
 ]
