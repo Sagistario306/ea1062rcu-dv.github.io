@@ -442,5 +442,17 @@
     "red": "BM",
     "corresponsal": "UB3EDM",
     "imagen": "qsl/UA1ZQN_314BE1.webp"
+  },
+  {
+    "indicativo": "UA1ZQN",
+    "codigo": "FC7615",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:47",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UB3EDM",
+    "imagen": "qsl/UA1ZQN_FC7615.webp"
   }
 ]
