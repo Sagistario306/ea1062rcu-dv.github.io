@@ -2590,5 +2590,17 @@
     "red": "BM",
     "corresponsal": "S56BFB",
     "imagen": "qsl/OE1CJG_7026BD.webp"
+  },
+  {
+    "indicativo": "OE1CJG",
+    "codigo": "4074FB",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "20:03",
+    "pais": "Austria",
+    "tg": "29320",
+    "red": "BM",
+    "corresponsal": "S56BFB",
+    "imagen": "qsl/OE1CJG_4074FB.webp"
   }
 ]
