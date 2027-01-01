@@ -802,5 +802,17 @@
     "red": "ADN",
     "corresponsal": "HP3HJG",
     "imagen": "qsl/HP1DBK_EF88F5.webp"
+  },
+  {
+    "indicativo": "K0EHT",
+    "codigo": "0EB4AD",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "N7ZLP",
+    "imagen": "qsl/K0EHT_0EB4AD.webp"
   }
 ]
