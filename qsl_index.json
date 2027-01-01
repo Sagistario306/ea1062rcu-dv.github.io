@@ -1330,5 +1330,17 @@
     "red": "BM",
     "corresponsal": "DU1SH",
     "imagen": "qsl/JA2TNS_8E0061.webp"
+  },
+  {
+    "indicativo": "JA2TNS",
+    "codigo": "70E321",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "02:07",
+    "pais": "Japón",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "DU1SH",
+    "imagen": "qsl/JA2TNS_70E321.webp"
   }
 ]
