@@ -418,5 +418,17 @@
     "red": "BM",
     "corresponsal": "UA1ZQN",
     "imagen": "qsl/UB3EDM_0008C1.webp"
+  },
+  {
+    "indicativo": "UB3EDM",
+    "codigo": "1E3F47",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:47",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UA1ZQN",
+    "imagen": "qsl/UB3EDM_1E3F47.webp"
   }
 ]
