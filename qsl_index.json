@@ -1726,5 +1726,17 @@
     "red": "ADN",
     "corresponsal": "DL2NS",
     "imagen": "qsl/SV1EJJ_8D4E2E.webp"
+  },
+  {
+    "indicativo": "SA7SKY",
+    "codigo": "2D5107",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:15",
+    "pais": "Suecia",
+    "tg": "24098",
+    "red": "BM",
+    "corresponsal": "OH6DL",
+    "imagen": "qsl/SA7SKY_2D5107.webp"
   }
 ]
