@@ -1954,5 +1954,17 @@
     "red": "BM",
     "corresponsal": "HA7BJA",
     "imagen": "qsl/HA7MI_F615B2.webp"
+  },
+  {
+    "indicativo": "HA7MI",
+    "codigo": "89D10D",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:52",
+    "pais": "Hungría",
+    "tg": "216",
+    "red": "BM",
+    "corresponsal": "HA7BJA",
+    "imagen": "qsl/HA7MI_89D10D.webp"
   }
 ]
