@@ -2182,5 +2182,17 @@
     "red": "BM",
     "corresponsal": "5B4ATS",
     "imagen": "qsl/SA7SVR_B3FDB8.webp"
+  },
+  {
+    "indicativo": "SA7SVR",
+    "codigo": "3EE7BB",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:38",
+    "pais": "Suecia",
+    "tg": "20208",
+    "red": "BM",
+    "corresponsal": "5B4ATS",
+    "imagen": "qsl/SA7SVR_3EE7BB.webp"
   }
 ]
