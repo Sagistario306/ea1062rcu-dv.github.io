@@ -1066,5 +1066,17 @@
     "red": "BM",
     "corresponsal": "N7ZLP",
     "imagen": "qsl/K0EHT_77EC68.webp"
+  },
+  {
+    "indicativo": "KQ4NDT",
+    "codigo": "311F89",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "31678",
+    "red": "BM",
+    "corresponsal": "AK4FD",
+    "imagen": "qsl/KQ4NDT_311F89.webp"
   }
 ]
