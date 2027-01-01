@@ -622,5 +622,17 @@
     "red": "BM",
     "corresponsal": "VE2DE",
     "imagen": "qsl/VE2ND_E1251B.webp"
+  },
+  {
+    "indicativo": "VE2ND",
+    "codigo": "C19803",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:19",
+    "pais": "Canadá",
+    "tg": "20800",
+    "red": "BM",
+    "corresponsal": "VE2DE",
+    "imagen": "qsl/VE2ND_C19803.webp"
   }
 ]
