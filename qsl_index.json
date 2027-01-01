@@ -1402,5 +1402,17 @@
     "red": "BM",
     "corresponsal": "S56BWT",
     "imagen": "qsl/S56BWZ_6395CE.webp"
+  },
+  {
+    "indicativo": "S56BWZ",
+    "codigo": "5EA8F8",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "05:09",
+    "pais": "Eslovenia",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S56BWT",
+    "imagen": "qsl/S56BWZ_5EA8F8.webp"
   }
 ]
