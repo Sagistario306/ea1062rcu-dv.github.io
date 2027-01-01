@@ -694,5 +694,17 @@
     "red": "BM",
     "corresponsal": "KD3ECB",
     "imagen": "qsl/GI1UPS_007C12.webp"
+  },
+  {
+    "indicativo": "GI1UPS",
+    "codigo": "56618C",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:26",
+    "pais": "Reino Unido",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KD3ECB",
+    "imagen": "qsl/GI1UPS_56618C.webp"
   }
 ]
