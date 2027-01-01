@@ -1174,5 +1174,17 @@
     "red": "BM",
     "corresponsal": "G1ZQC",
     "imagen": "qsl/ZL1FS_09494D.webp"
+  },
+  {
+    "indicativo": "ZL1FS",
+    "codigo": "CA4DF0",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Nueva Zelanda",
+    "tg": "95",
+    "red": "BM",
+    "corresponsal": "G1ZQC",
+    "imagen": "qsl/ZL1FS_CA4DF0.webp"
   }
 ]
