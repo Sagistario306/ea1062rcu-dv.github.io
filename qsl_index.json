@@ -262,5 +262,17 @@
     "red": "BM",
     "corresponsal": "XE2LVM",
     "imagen": "qsl/YY6RTJ_F4DDE1.webp"
+  },
+  {
+    "indicativo": "YY5SAW",
+    "codigo": "5BC43B",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:41",
+    "pais": "Venezuela",
+    "tg": "734",
+    "red": "BM",
+    "corresponsal": "KR4HDA",
+    "imagen": "qsl/YY5SAW_5BC43B.webp"
   }
 ]
