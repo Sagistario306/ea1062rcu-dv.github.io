@@ -238,5 +238,17 @@
     "red": "BM",
     "corresponsal": "W9SDI",
     "imagen": "qsl/MI3CID_931700.webp"
+  },
+  {
+    "indicativo": "YY6RTJ",
+    "codigo": "D17720",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Venezuela",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE2LVM",
+    "imagen": "qsl/YY6RTJ_D17720.webp"
   }
 ]
