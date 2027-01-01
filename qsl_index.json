@@ -358,5 +358,17 @@
     "red": "ADN",
     "corresponsal": "YV2CM",
     "imagen": "qsl/PY2ZYV_72F5DA.webp"
+  },
+  {
+    "indicativo": "PY6OX",
+    "codigo": "5861BE",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:45",
+    "pais": "Brasil",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PU7JFX",
+    "imagen": "qsl/PY6OX_5861BE.webp"
   }
 ]
