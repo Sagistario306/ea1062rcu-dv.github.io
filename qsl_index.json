@@ -2098,5 +2098,17 @@
     "red": "ADN",
     "corresponsal": "IW2IWD",
     "imagen": "qsl/HB3YNL_95EE57.webp"
+  },
+  {
+    "indicativo": "HB3YNL",
+    "codigo": "8CBE91",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:53",
+    "pais": "Suiza",
+    "tg": "222222",
+    "red": "ADN",
+    "corresponsal": "IW2IWD",
+    "imagen": "qsl/HB3YNL_8CBE91.webp"
   }
 ]
