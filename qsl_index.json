@@ -1258,5 +1258,17 @@
     "red": "BM",
     "corresponsal": "HK5AKN",
     "imagen": "qsl/HK5XYE_F32FC3.webp"
+  },
+  {
+    "indicativo": "HK5XYE",
+    "codigo": "84D031",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:23",
+    "pais": "Colombia",
+    "tg": "73209",
+    "red": "BM",
+    "corresponsal": "HK5AKN",
+    "imagen": "qsl/HK5XYE_84D031.webp"
   }
 ]
