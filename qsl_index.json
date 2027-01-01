@@ -34,5 +34,17 @@
     "red": "BM",
     "corresponsal": "W6COR",
     "imagen": "qsl/XE2LVM_DC792D.webp"
+  },
+  {
+    "indicativo": "XE2LVM",
+    "codigo": "B7BB80",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "México",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "W6COR",
+    "imagen": "qsl/XE2LVM_B7BB80.webp"
   }
 ]
