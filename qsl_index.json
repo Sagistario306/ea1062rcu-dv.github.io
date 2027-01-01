@@ -130,5 +130,17 @@
     "red": "BM",
     "corresponsal": "VU2FFW",
     "imagen": "qsl/VU2JSM_E00A09.webp"
+  },
+  {
+    "indicativo": "VU2JSM",
+    "codigo": "3E2CFD",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "India",
+    "tg": "4040454",
+    "red": "BM",
+    "corresponsal": "VU2FFW",
+    "imagen": "qsl/VU2JSM_3E2CFD.webp"
   }
 ]
