@@ -838,5 +838,17 @@
     "red": "BM",
     "corresponsal": "K0EHT",
     "imagen": "qsl/N7ZLP_33DE05.webp"
+  },
+  {
+    "indicativo": "NN4H",
+    "codigo": "007619",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "3121232",
+    "red": "BM",
+    "corresponsal": "W1JOP",
+    "imagen": "qsl/NN4H_007619.webp"
   }
 ]
