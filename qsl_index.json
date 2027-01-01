@@ -1486,5 +1486,17 @@
     "red": "BM",
     "corresponsal": "OH3OM",
     "imagen": "qsl/OH3NK_4BFAD7.webp"
+  },
+  {
+    "indicativo": "YM5VKA",
+    "codigo": "E6CD85",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:36",
+    "pais": "Turquía",
+    "tg": "286112",
+    "red": "ADN",
+    "corresponsal": "TA2BBE",
+    "imagen": "qsl/YM5VKA_E6CD85.webp"
   }
 ]
