@@ -2566,5 +2566,17 @@
     "red": "BM",
     "corresponsal": "DG7KBI",
     "imagen": "qsl/ZL1STAR_3499A7.webp"
+  },
+  {
+    "indicativo": "ZL1STAR",
+    "codigo": "E4616D",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "19:34",
+    "pais": "Nueva Zelanda",
+    "tg": "262",
+    "red": "BM",
+    "corresponsal": "DG7KBI",
+    "imagen": "qsl/ZL1STAR_E4616D.webp"
   }
 ]
