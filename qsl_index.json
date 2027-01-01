@@ -874,5 +874,17 @@
     "red": "BM",
     "corresponsal": "NN4H",
     "imagen": "qsl/W1JOP_DCB5DF.webp"
+  },
+  {
+    "indicativo": "CE3TKG",
+    "codigo": "B44D25",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Chile",
+    "tg": "730",
+    "red": "BM",
+    "corresponsal": "TI4MVV",
+    "imagen": "qsl/CE3TKG_B44D25.webp"
   }
 ]
