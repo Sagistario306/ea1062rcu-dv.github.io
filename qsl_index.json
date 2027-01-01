@@ -982,5 +982,17 @@
     "red": "BM",
     "corresponsal": "PA1DL",
     "imagen": "qsl/DO1YE_2D2214.webp"
+  },
+  {
+    "indicativo": "EB4DDE",
+    "codigo": "02D553",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "España",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "HJ7SEB",
+    "imagen": "qsl/EB4DDE_02D553.webp"
   }
 ]
