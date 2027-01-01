@@ -214,5 +214,17 @@
     "red": "BM",
     "corresponsal": "EA8AJC",
     "imagen": "qsl/EA4HXS_56DD58.webp"
+  },
+  {
+    "indicativo": "MI3CID",
+    "codigo": "0F01BD",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Reino Unido",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "W9SDI",
+    "imagen": "qsl/MI3CID_0F01BD.webp"
   }
 ]
