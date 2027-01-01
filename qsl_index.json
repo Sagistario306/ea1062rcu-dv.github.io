@@ -2398,5 +2398,17 @@
     "red": "BM",
     "corresponsal": "TB8MAM",
     "imagen": "qsl/YO6HF_B2B849.webp"
+  },
+  {
+    "indicativo": "YO6HF",
+    "codigo": "920E71",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "16:12",
+    "pais": "Rumanía",
+    "tg": "286100",
+    "red": "BM",
+    "corresponsal": "TB8MAM",
+    "imagen": "qsl/YO6HF_920E71.webp"
   }
 ]
