@@ -2206,5 +2206,17 @@
     "red": "BM",
     "corresponsal": "R3DBF",
     "imagen": "qsl/OE5KBO_963CBA.webp"
+  },
+  {
+    "indicativo": "OE5KBO",
+    "codigo": "D656B3",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "12:11",
+    "pais": "Austria",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R3DBF",
+    "imagen": "qsl/OE5KBO_D656B3.webp"
   }
 ]
