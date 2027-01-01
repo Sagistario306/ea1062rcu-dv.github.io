@@ -1774,5 +1774,17 @@
     "red": "BM",
     "corresponsal": "F4IMV",
     "imagen": "qsl/F4ALT_41A0D8.webp"
+  },
+  {
+    "indicativo": "F4IMV",
+    "codigo": "40D258",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ALT",
+    "imagen": "qsl/F4IMV_40D258.webp"
   }
 ]
