@@ -2338,5 +2338,17 @@
     "red": "BM",
     "corresponsal": "LU1ETR",
     "imagen": "qsl/CX3JU_4792E3.webp"
+  },
+  {
+    "indicativo": "A65IV",
+    "codigo": "CF4815",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:50",
+    "pais": "Emiratos Árabes",
+    "tg": "510",
+    "red": "BM",
+    "corresponsal": "YC0AXC",
+    "imagen": "qsl/A65IV_CF4815.webp"
   }
 ]
