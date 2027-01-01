@@ -1750,5 +1750,17 @@
     "red": "BM",
     "corresponsal": "OH6DL",
     "imagen": "qsl/SA7SKY_6D9483.webp"
+  },
+  {
+    "indicativo": "F4ALT",
+    "codigo": "194E28",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4IMV",
+    "imagen": "qsl/F4ALT_194E28.webp"
   }
 ]
