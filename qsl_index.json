@@ -562,5 +562,17 @@
     "red": "BM",
     "corresponsal": "BI4KHM",
     "imagen": "qsl/BA4KUW_A0B74A.webp"
+  },
+  {
+    "indicativo": "VA7XJC",
+    "codigo": "00CE34",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:13",
+    "pais": "Canadá",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N5GB",
+    "imagen": "qsl/VA7XJC_00CE34.webp"
   }
 ]
