@@ -1810,5 +1810,17 @@
     "red": "BM",
     "corresponsal": "F4ALT",
     "imagen": "qsl/LX7DID_FA7705.webp"
+  },
+  {
+    "indicativo": "LX7DID",
+    "codigo": "C0E7BF",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Luxemburgo",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ALT",
+    "imagen": "qsl/LX7DID_C0E7BF.webp"
   }
 ]
