@@ -1354,5 +1354,17 @@
     "red": "BM",
     "corresponsal": "9V1AO",
     "imagen": "qsl/9V1AV_4665A6.webp"
+  },
+  {
+    "indicativo": "9V1AV",
+    "codigo": "035569",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "03:55",
+    "pais": "Singapur",
+    "tg": "50210",
+    "red": "BM",
+    "corresponsal": "9V1AO",
+    "imagen": "qsl/9V1AV_035569.webp"
   }
 ]
