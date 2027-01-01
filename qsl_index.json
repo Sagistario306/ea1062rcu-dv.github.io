@@ -502,5 +502,17 @@
     "red": "BM",
     "corresponsal": "LU8HLB",
     "imagen": "qsl/LU8HPA_0682F8.webp"
+  },
+  {
+    "indicativo": "LU8HPA",
+    "codigo": "405ED1",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:12",
+    "pais": "Argentina",
+    "tg": "72205",
+    "red": "BM",
+    "corresponsal": "LU8HLB",
+    "imagen": "qsl/LU8HPA_405ED1.webp"
   }
 ]
