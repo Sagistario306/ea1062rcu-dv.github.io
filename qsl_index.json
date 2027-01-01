@@ -1714,5 +1714,17 @@
     "red": "ADN",
     "corresponsal": "DL2NS",
     "imagen": "qsl/SV1EJJ_A4592C.webp"
+  },
+  {
+    "indicativo": "SV1EJJ",
+    "codigo": "8D4E2E",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:31",
+    "pais": "Grecia",
+    "tg": "20210",
+    "red": "ADN",
+    "corresponsal": "DL2NS",
+    "imagen": "qsl/SV1EJJ_8D4E2E.webp"
   }
 ]
