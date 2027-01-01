@@ -1738,5 +1738,17 @@
     "red": "BM",
     "corresponsal": "OH6DL",
     "imagen": "qsl/SA7SKY_2D5107.webp"
+  },
+  {
+    "indicativo": "SA7SKY",
+    "codigo": "6D9483",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:15",
+    "pais": "Suecia",
+    "tg": "24098",
+    "red": "BM",
+    "corresponsal": "OH6DL",
+    "imagen": "qsl/SA7SKY_6D9483.webp"
   }
 ]
