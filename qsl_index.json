@@ -1846,5 +1846,17 @@
     "red": "ADN",
     "corresponsal": "IZ6YYA",
     "imagen": "qsl/IW6NBX_EA19ED.webp"
+  },
+  {
+    "indicativo": "IZ6YYA",
+    "codigo": "08CFD6",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:01",
+    "pais": "Italia",
+    "tg": "22269",
+    "red": "ADN",
+    "corresponsal": "IW6NBX",
+    "imagen": "qsl/IZ6YYA_08CFD6.webp"
   }
 ]
