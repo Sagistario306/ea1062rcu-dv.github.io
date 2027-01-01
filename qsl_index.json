@@ -2350,5 +2350,17 @@
     "red": "BM",
     "corresponsal": "YC0AXC",
     "imagen": "qsl/A65IV_CF4815.webp"
+  },
+  {
+    "indicativo": "A65IV",
+    "codigo": "2898D7",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:50",
+    "pais": "Emiratos Árabes",
+    "tg": "510",
+    "red": "BM",
+    "corresponsal": "YC0AXC",
+    "imagen": "qsl/A65IV_2898D7.webp"
   }
 ]
