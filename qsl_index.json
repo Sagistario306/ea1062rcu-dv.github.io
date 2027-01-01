@@ -1570,5 +1570,17 @@
     "red": "ADN",
     "corresponsal": "F6KCE",
     "imagen": "qsl/F4HBA_70E5FD.webp"
+  },
+  {
+    "indicativo": "F4HBA",
+    "codigo": "881A5E",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "07:30",
+    "pais": "Francia",
+    "tg": "20899",
+    "red": "ADN",
+    "corresponsal": "F6KCE",
+    "imagen": "qsl/F4HBA_881A5E.webp"
   }
 ]
