@@ -1306,5 +1306,17 @@
     "red": "BM",
     "corresponsal": "JA2TNS",
     "imagen": "qsl/DU1SH_C88534.webp"
+  },
+  {
+    "indicativo": "DU1SH",
+    "codigo": "E29B05",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "02:07",
+    "pais": "Filipinas",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "JA2TNS",
+    "imagen": "qsl/DU1SH_E29B05.webp"
   }
 ]
