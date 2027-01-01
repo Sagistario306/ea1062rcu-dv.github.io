@@ -202,5 +202,17 @@
     "red": "BM",
     "corresponsal": "EA8AJC",
     "imagen": "qsl/EA4HXS_2C0682.webp"
+  },
+  {
+    "indicativo": "EA4HXS",
+    "codigo": "56DD58",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:39",
+    "pais": "España",
+    "tg": "21438",
+    "red": "BM",
+    "corresponsal": "EA8AJC",
+    "imagen": "qsl/EA4HXS_56DD58.webp"
   }
 ]
