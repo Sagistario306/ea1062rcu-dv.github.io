@@ -2482,5 +2482,17 @@
     "red": "BM",
     "corresponsal": "N0OGS",
     "imagen": "qsl/EI6HPB_028ACC.webp"
+  },
+  {
+    "indicativo": "KG4FZG",
+    "codigo": "C936A6",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:01",
+    "pais": "Guantánamo",
+    "tg": "316487",
+    "red": "ADN",
+    "corresponsal": "KQ4CCM",
+    "imagen": "qsl/KG4FZG_C936A6.webp"
   }
 ]
