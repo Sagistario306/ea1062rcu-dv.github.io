@@ -2530,5 +2530,17 @@
     "red": "BM",
     "corresponsal": "E73EAN",
     "imagen": "qsl/E73BI_6947F5.webp"
+  },
+  {
+    "indicativo": "9A3SDB",
+    "codigo": "4DCB8B",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:48",
+    "pais": "Croacia",
+    "tg": "218037",
+    "red": "BM",
+    "corresponsal": "E73BI",
+    "imagen": "qsl/9A3SDB_4DCB8B.webp"
   }
 ]
