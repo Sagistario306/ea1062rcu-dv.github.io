@@ -826,5 +826,17 @@
     "red": "BM",
     "corresponsal": "AK4FD",
     "imagen": "qsl/KQ4NDT_53498D.webp"
+  },
+  {
+    "indicativo": "N7ZLP",
+    "codigo": "33DE05",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K0EHT",
+    "imagen": "qsl/N7ZLP_33DE05.webp"
   }
 ]
