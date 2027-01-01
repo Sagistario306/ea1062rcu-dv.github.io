@@ -2158,5 +2158,17 @@
     "red": "BM",
     "corresponsal": "SA7SVR",
     "imagen": "qsl/5B4ATS_1287D8.webp"
+  },
+  {
+    "indicativo": "5B4ATS",
+    "codigo": "E2EEFC",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:38",
+    "pais": "Chipre",
+    "tg": "20208",
+    "red": "BM",
+    "corresponsal": "SA7SVR",
+    "imagen": "qsl/5B4ATS_E2EEFC.webp"
   }
 ]
