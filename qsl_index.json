@@ -526,5 +526,17 @@
     "red": "BM",
     "corresponsal": "BA4KUW",
     "imagen": "qsl/BI4KHM_4E4516.webp"
+  },
+  {
+    "indicativo": "BI4KHM",
+    "codigo": "AD8951",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:52",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA4KUW",
+    "imagen": "qsl/BI4KHM_AD8951.webp"
   }
 ]
