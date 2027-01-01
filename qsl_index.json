@@ -142,5 +142,17 @@
     "red": "BM",
     "corresponsal": "VU2FFW",
     "imagen": "qsl/VU2JSM_3E2CFD.webp"
+  },
+  {
+    "indicativo": "CE4UYP",
+    "codigo": "882364",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Chile",
+    "tg": "730170",
+    "red": "ADN",
+    "corresponsal": "CA3AHT",
+    "imagen": "qsl/CE4UYP_882364.webp"
   }
 ]
