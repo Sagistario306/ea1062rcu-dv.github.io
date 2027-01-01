@@ -1210,5 +1210,17 @@
     "red": "BM",
     "corresponsal": "DO1YE",
     "imagen": "qsl/PA1DL_844260.webp"
+  },
+  {
+    "indicativo": "TI4MVV",
+    "codigo": "2B688F",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Costa Rica",
+    "tg": "730",
+    "red": "BM",
+    "corresponsal": "CE3TKG",
+    "imagen": "qsl/TI4MVV_2B688F.webp"
   }
 ]
