@@ -1414,5 +1414,17 @@
     "red": "BM",
     "corresponsal": "S56BWT",
     "imagen": "qsl/S56BWZ_5EA8F8.webp"
+  },
+  {
+    "indicativo": "UN4PD",
+    "codigo": "2A07EC",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "05:16",
+    "pais": "Kazajistán",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UA1ZQN",
+    "imagen": "qsl/UN4PD_2A07EC.webp"
   }
 ]
