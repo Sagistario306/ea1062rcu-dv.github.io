@@ -1978,5 +1978,17 @@
     "red": "BM",
     "corresponsal": "HA7MI",
     "imagen": "qsl/HA7BJA_036F16.webp"
+  },
+  {
+    "indicativo": "HA7BJA",
+    "codigo": "E0479B",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:52",
+    "pais": "Hungría",
+    "tg": "216",
+    "red": "BM",
+    "corresponsal": "HA7MI",
+    "imagen": "qsl/HA7BJA_E0479B.webp"
   }
 ]
