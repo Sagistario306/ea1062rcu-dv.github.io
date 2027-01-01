@@ -2518,5 +2518,17 @@
     "red": "BM",
     "corresponsal": "E73EAN",
     "imagen": "qsl/E73BI_AE2DDB.webp"
+  },
+  {
+    "indicativo": "E73BI",
+    "codigo": "6947F5",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "18:25",
+    "pais": "Bosnia",
+    "tg": "218037",
+    "red": "BM",
+    "corresponsal": "E73EAN",
+    "imagen": "qsl/E73BI_6947F5.webp"
   }
 ]
