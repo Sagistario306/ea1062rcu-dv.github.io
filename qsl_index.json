@@ -1366,5 +1366,17 @@
     "red": "BM",
     "corresponsal": "9V1AO",
     "imagen": "qsl/9V1AV_035569.webp"
+  },
+  {
+    "indicativo": "EA1KDD",
+    "codigo": "B6CEA0",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "04:46",
+    "pais": "España",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE1PCA",
+    "imagen": "qsl/EA1KDD_B6CEA0.webp"
   }
 ]
