@@ -2002,5 +2002,17 @@
     "red": "BM",
     "corresponsal": "F4EJW",
     "imagen": "qsl/HH2WPC_082099.webp"
+  },
+  {
+    "indicativo": "HH2WPC",
+    "codigo": "AD033C",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:34",
+    "pais": "Haití",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4EJW",
+    "imagen": "qsl/HH2WPC_AD033C.webp"
   }
 ]
