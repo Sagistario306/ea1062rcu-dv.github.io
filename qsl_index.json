@@ -1342,5 +1342,17 @@
     "red": "BM",
     "corresponsal": "DU1SH",
     "imagen": "qsl/JA2TNS_70E321.webp"
+  },
+  {
+    "indicativo": "9V1AV",
+    "codigo": "4665A6",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "03:55",
+    "pais": "Singapur",
+    "tg": "50210",
+    "red": "BM",
+    "corresponsal": "9V1AO",
+    "imagen": "qsl/9V1AV_4665A6.webp"
   }
 ]
