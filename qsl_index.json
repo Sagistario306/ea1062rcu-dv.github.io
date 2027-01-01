@@ -1462,5 +1462,17 @@
     "red": "BM",
     "corresponsal": "OH3NK",
     "imagen": "qsl/OH3OM_E011F1.webp"
+  },
+  {
+    "indicativo": "OH3NK",
+    "codigo": "506689",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:08",
+    "pais": "Finlandia",
+    "tg": "24433",
+    "red": "BM",
+    "corresponsal": "OH3OM",
+    "imagen": "qsl/OH3NK_506689.webp"
   }
 ]
