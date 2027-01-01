@@ -2254,5 +2254,17 @@
     "red": "BM",
     "corresponsal": "BA4SRJ",
     "imagen": "qsl/BV7SQ_1581A5.webp"
+  },
+  {
+    "indicativo": "BV7SQ",
+    "codigo": "EA18A7",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "13:25",
+    "pais": "Taiwán",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BA4SRJ",
+    "imagen": "qsl/BV7SQ_EA18A7.webp"
   }
 ]
