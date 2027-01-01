@@ -2218,5 +2218,17 @@
     "red": "BM",
     "corresponsal": "R3DBF",
     "imagen": "qsl/OE5KBO_D656B3.webp"
+  },
+  {
+    "indicativo": "UR5TMZ",
+    "codigo": "8C724A",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:56",
+    "pais": "Ucrania",
+    "tg": "25523",
+    "red": "BM",
+    "corresponsal": "UR5BLK",
+    "imagen": "qsl/UR5TMZ_8C724A.webp"
   }
 ]
