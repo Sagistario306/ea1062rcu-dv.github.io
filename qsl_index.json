@@ -1906,5 +1906,17 @@
     "red": "ADN",
     "corresponsal": "IU4EBH",
     "imagen": "qsl/HB9TUO_F9DAF6.webp"
+  },
+  {
+    "indicativo": "HB9TUO",
+    "codigo": "19DEED",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:17",
+    "pais": "Suiza",
+    "tg": "222222",
+    "red": "ADN",
+    "corresponsal": "IU4EBH",
+    "imagen": "qsl/HB9TUO_19DEED.webp"
   }
 ]
