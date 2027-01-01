@@ -1426,5 +1426,17 @@
     "red": "BM",
     "corresponsal": "UA1ZQN",
     "imagen": "qsl/UN4PD_2A07EC.webp"
+  },
+  {
+    "indicativo": "UN4PD",
+    "codigo": "9C5829",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "05:16",
+    "pais": "Kazajistán",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UA1ZQN",
+    "imagen": "qsl/UN4PD_9C5829.webp"
   }
 ]
