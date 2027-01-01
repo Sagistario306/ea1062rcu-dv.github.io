@@ -1966,5 +1966,17 @@
     "red": "BM",
     "corresponsal": "HA7BJA",
     "imagen": "qsl/HA7MI_89D10D.webp"
+  },
+  {
+    "indicativo": "HA7BJA",
+    "codigo": "036F16",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:52",
+    "pais": "Hungría",
+    "tg": "216",
+    "red": "BM",
+    "corresponsal": "HA7MI",
+    "imagen": "qsl/HA7BJA_036F16.webp"
   }
 ]
