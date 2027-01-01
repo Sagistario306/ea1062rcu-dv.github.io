@@ -1690,5 +1690,17 @@
     "red": "BM",
     "corresponsal": "PD1LOI",
     "imagen": "qsl/PD0EJN_70270C.webp"
+  },
+  {
+    "indicativo": "PD0EJN",
+    "codigo": "20E7AB",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:15",
+    "pais": "Países Bajos",
+    "tg": "204",
+    "red": "BM",
+    "corresponsal": "PD1LOI",
+    "imagen": "qsl/PD0EJN_20E7AB.webp"
   }
 ]
