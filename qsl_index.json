@@ -682,5 +682,17 @@
     "red": "BM",
     "corresponsal": "BA8CLG",
     "imagen": "qsl/HS9FMO_159015.webp"
+  },
+  {
+    "indicativo": "GI1UPS",
+    "codigo": "007C12",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:26",
+    "pais": "Reino Unido",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KD3ECB",
+    "imagen": "qsl/GI1UPS_007C12.webp"
   }
 ]
