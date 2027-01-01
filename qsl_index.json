@@ -406,5 +406,17 @@
     "red": "BM",
     "corresponsal": "PY6OX",
     "imagen": "qsl/PU7JFX_4A9CC4.webp"
+  },
+  {
+    "indicativo": "UB3EDM",
+    "codigo": "0008C1",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:47",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "UA1ZQN",
+    "imagen": "qsl/UB3EDM_0008C1.webp"
   }
 ]
