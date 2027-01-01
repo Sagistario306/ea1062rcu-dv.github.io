@@ -1450,5 +1450,17 @@
     "red": "BM",
     "corresponsal": "OH3NK",
     "imagen": "qsl/OH3OM_6DA287.webp"
+  },
+  {
+    "indicativo": "OH3OM",
+    "codigo": "E011F1",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:08",
+    "pais": "Finlandia",
+    "tg": "24433",
+    "red": "BM",
+    "corresponsal": "OH3NK",
+    "imagen": "qsl/OH3OM_E011F1.webp"
   }
 ]
