@@ -790,5 +790,17 @@
     "red": "BM",
     "corresponsal": "CT1FUH",
     "imagen": "qsl/CT7APZ_DE2A76.webp"
+  },
+  {
+    "indicativo": "HP1DBK",
+    "codigo": "EF88F5",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:06",
+    "pais": "Panamá",
+    "tg": "7146",
+    "red": "ADN",
+    "corresponsal": "HP3HJG",
+    "imagen": "qsl/HP1DBK_EF88F5.webp"
   }
 ]
