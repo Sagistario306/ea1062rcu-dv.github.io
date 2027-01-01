@@ -1522,5 +1522,17 @@
     "red": "ADN",
     "corresponsal": "YM5VKA",
     "imagen": "qsl/TA2BBE_8CA452.webp"
+  },
+  {
+    "indicativo": "TA2BBE",
+    "codigo": "46D645",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:36",
+    "pais": "Turquía",
+    "tg": "286112",
+    "red": "ADN",
+    "corresponsal": "YM5VKA",
+    "imagen": "qsl/TA2BBE_46D645.webp"
   }
 ]
