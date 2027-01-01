@@ -514,5 +514,17 @@
     "red": "BM",
     "corresponsal": "LU8HLB",
     "imagen": "qsl/LU8HPA_405ED1.webp"
+  },
+  {
+    "indicativo": "BI4KHM",
+    "codigo": "4E4516",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:52",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA4KUW",
+    "imagen": "qsl/BI4KHM_4E4516.webp"
   }
 ]
