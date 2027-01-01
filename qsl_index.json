@@ -658,5 +658,17 @@
     "red": "BM",
     "corresponsal": "DK5AC",
     "imagen": "qsl/DO3BIG_DA9087.webp"
+  },
+  {
+    "indicativo": "HS9FMO",
+    "codigo": "8D51AC",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:23",
+    "pais": "Tailandia",
+    "tg": "460088",
+    "red": "BM",
+    "corresponsal": "BA8CLG",
+    "imagen": "qsl/HS9FMO_8D51AC.webp"
   }
 ]
