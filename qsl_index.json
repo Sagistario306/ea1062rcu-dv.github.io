@@ -226,5 +226,17 @@
     "red": "BM",
     "corresponsal": "W9SDI",
     "imagen": "qsl/MI3CID_0F01BD.webp"
+  },
+  {
+    "indicativo": "MI3CID",
+    "codigo": "931700",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Reino Unido",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "W9SDI",
+    "imagen": "qsl/MI3CID_931700.webp"
   }
 ]
