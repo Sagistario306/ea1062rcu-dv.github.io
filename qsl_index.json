@@ -2362,5 +2362,17 @@
     "red": "BM",
     "corresponsal": "YC0AXC",
     "imagen": "qsl/A65IV_2898D7.webp"
+  },
+  {
+    "indicativo": "ZS4DB",
+    "codigo": "167B12",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "15:22",
+    "pais": "Sudáfrica",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KE0DSV",
+    "imagen": "qsl/ZS4DB_167B12.webp"
   }
 ]
