@@ -2554,5 +2554,17 @@
     "red": "BM",
     "corresponsal": "E73BI",
     "imagen": "qsl/9A3SDB_1A5460.webp"
+  },
+  {
+    "indicativo": "ZL1STAR",
+    "codigo": "3499A7",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "19:34",
+    "pais": "Nueva Zelanda",
+    "tg": "262",
+    "red": "BM",
+    "corresponsal": "DG7KBI",
+    "imagen": "qsl/ZL1STAR_3499A7.webp"
   }
 ]
