@@ -1138,5 +1138,17 @@
     "red": "BM",
     "corresponsal": "M7EWY",
     "imagen": "qsl/VK3BCS_2FED43.webp"
+  },
+  {
+    "indicativo": "VK3BCS",
+    "codigo": "85FFD6",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Australia",
+    "tg": "5053",
+    "red": "BM",
+    "corresponsal": "M7EWY",
+    "imagen": "qsl/VK3BCS_85FFD6.webp"
   }
 ]
