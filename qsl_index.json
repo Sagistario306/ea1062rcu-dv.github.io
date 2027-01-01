@@ -2302,5 +2302,17 @@
     "red": "BM",
     "corresponsal": "EA5WM",
     "imagen": "qsl/TG8AKV_B07A6E.webp"
+  },
+  {
+    "indicativo": "TG8AKV",
+    "codigo": "4998B3",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:35",
+    "pais": "Guatemala",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EA5WM",
+    "imagen": "qsl/TG8AKV_4998B3.webp"
   }
 ]
