@@ -574,5 +574,17 @@
     "red": "BM",
     "corresponsal": "N5GB",
     "imagen": "qsl/VA7XJC_00CE34.webp"
+  },
+  {
+    "indicativo": "VA7XJC",
+    "codigo": "9F7723",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:13",
+    "pais": "Canadá",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N5GB",
+    "imagen": "qsl/VA7XJC_9F7723.webp"
   }
 ]
