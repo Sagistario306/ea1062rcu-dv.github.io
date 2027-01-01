@@ -394,5 +394,17 @@
     "red": "BM",
     "corresponsal": "PY6OX",
     "imagen": "qsl/PU7JFX_AA4B33.webp"
+  },
+  {
+    "indicativo": "PU7JFX",
+    "codigo": "4A9CC4",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:45",
+    "pais": "Brasil",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PY6OX",
+    "imagen": "qsl/PU7JFX_4A9CC4.webp"
   }
 ]
