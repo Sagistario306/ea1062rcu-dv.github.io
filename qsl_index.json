@@ -286,5 +286,17 @@
     "red": "BM",
     "corresponsal": "KR4HDA",
     "imagen": "qsl/YY5SAW_8DE5B4.webp"
+  },
+  {
+    "indicativo": "XE1LAB",
+    "codigo": "703AE1",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:41",
+    "pais": "México",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "XE2LVM",
+    "imagen": "qsl/XE1LAB_703AE1.webp"
   }
 ]
