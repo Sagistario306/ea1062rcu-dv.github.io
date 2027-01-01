@@ -310,5 +310,17 @@
     "red": "BM",
     "corresponsal": "XE2LVM",
     "imagen": "qsl/XE1LAB_568E7D.webp"
+  },
+  {
+    "indicativo": "YC9DN",
+    "codigo": "42F8B2",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Indonesia",
+    "tg": "510",
+    "red": "BM",
+    "corresponsal": "YC0AXC",
+    "imagen": "qsl/YC9DN_42F8B2.webp"
   }
 ]
