@@ -1918,5 +1918,17 @@
     "red": "ADN",
     "corresponsal": "IU4EBH",
     "imagen": "qsl/HB9TUO_19DEED.webp"
+  },
+  {
+    "indicativo": "YT7ALE",
+    "codigo": "3AFC67",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:49",
+    "pais": "Serbia",
+    "tg": "220008",
+    "red": "BM",
+    "corresponsal": "YT3VD",
+    "imagen": "qsl/YT7ALE_3AFC67.webp"
   }
 ]
