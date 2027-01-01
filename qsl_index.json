@@ -1618,5 +1618,17 @@
     "red": "ADN",
     "corresponsal": "LZ1BLG",
     "imagen": "qsl/LZ9TT_909B75.webp"
+  },
+  {
+    "indicativo": "LZ9TT",
+    "codigo": "18B59E",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "07:30",
+    "pais": "Bulgaria",
+    "tg": "284",
+    "red": "ADN",
+    "corresponsal": "LZ1BLG",
+    "imagen": "qsl/LZ9TT_18B59E.webp"
   }
 ]
