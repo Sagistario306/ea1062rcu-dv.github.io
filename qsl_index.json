@@ -46,5 +46,17 @@
     "red": "BM",
     "corresponsal": "W6COR",
     "imagen": "qsl/XE2LVM_B7BB80.webp"
+  },
+  {
+    "indicativo": "HL5FKP",
+    "codigo": "B4721F",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "6K5XHZ",
+    "imagen": "qsl/HL5FKP_B4721F.webp"
   }
 ]
