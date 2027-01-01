@@ -1102,5 +1102,17 @@
     "red": "BM",
     "corresponsal": "VK3BCS",
     "imagen": "qsl/M7EWY_BA939C.webp"
+  },
+  {
+    "indicativo": "N7ZLP",
+    "codigo": "08800B",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K0EHT",
+    "imagen": "qsl/N7ZLP_08800B.webp"
   }
 ]
