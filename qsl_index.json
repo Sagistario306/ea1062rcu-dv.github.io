@@ -1078,5 +1078,17 @@
     "red": "BM",
     "corresponsal": "AK4FD",
     "imagen": "qsl/KQ4NDT_311F89.webp"
+  },
+  {
+    "indicativo": "M7EWY",
+    "codigo": "6D34D6",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Reino Unido",
+    "tg": "5053",
+    "red": "BM",
+    "corresponsal": "VK3BCS",
+    "imagen": "qsl/M7EWY_6D34D6.webp"
   }
 ]
