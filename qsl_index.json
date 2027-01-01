@@ -70,5 +70,17 @@
     "red": "BM",
     "corresponsal": "6K5XHZ",
     "imagen": "qsl/HL5FKP_CB5E1F.webp"
+  },
+  {
+    "indicativo": "6K5XHZ",
+    "codigo": "8122F3",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "HL5FKP",
+    "imagen": "qsl/6K5XHZ_8122F3.webp"
   }
 ]
