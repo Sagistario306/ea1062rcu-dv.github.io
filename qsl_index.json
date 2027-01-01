@@ -2242,5 +2242,17 @@
     "red": "BM",
     "corresponsal": "UR5BLK",
     "imagen": "qsl/UR5TMZ_97A802.webp"
+  },
+  {
+    "indicativo": "BV7SQ",
+    "codigo": "1581A5",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "13:25",
+    "pais": "Taiwán",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BA4SRJ",
+    "imagen": "qsl/BV7SQ_1581A5.webp"
   }
 ]
