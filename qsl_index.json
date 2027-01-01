@@ -1786,5 +1786,17 @@
     "red": "BM",
     "corresponsal": "F4ALT",
     "imagen": "qsl/F4IMV_40D258.webp"
+  },
+  {
+    "indicativo": "F4IMV",
+    "codigo": "9D9195",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ALT",
+    "imagen": "qsl/F4IMV_9D9195.webp"
   }
 ]
