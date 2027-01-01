@@ -1270,5 +1270,17 @@
     "red": "BM",
     "corresponsal": "HK5AKN",
     "imagen": "qsl/HK5XYE_84D031.webp"
+  },
+  {
+    "indicativo": "EA4CZR",
+    "codigo": "B8FE54",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:54",
+    "pais": "España",
+    "tg": "21438",
+    "red": "BM",
+    "corresponsal": "EA8AJC",
+    "imagen": "qsl/EA4CZR_B8FE54.webp"
   }
 ]
