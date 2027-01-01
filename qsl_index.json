@@ -2194,5 +2194,17 @@
     "red": "BM",
     "corresponsal": "5B4ATS",
     "imagen": "qsl/SA7SVR_3EE7BB.webp"
+  },
+  {
+    "indicativo": "OE5KBO",
+    "codigo": "963CBA",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "12:11",
+    "pais": "Austria",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R3DBF",
+    "imagen": "qsl/OE5KBO_963CBA.webp"
   }
 ]
