@@ -2110,5 +2110,17 @@
     "red": "ADN",
     "corresponsal": "IW2IWD",
     "imagen": "qsl/HB3YNL_8CBE91.webp"
+  },
+  {
+    "indicativo": "OZ2AK",
+    "codigo": "D3992C",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:10",
+    "pais": "Dinamarca",
+    "tg": "238",
+    "red": "BM",
+    "corresponsal": "OZ9RF",
+    "imagen": "qsl/OZ2AK_D3992C.webp"
   }
 ]
