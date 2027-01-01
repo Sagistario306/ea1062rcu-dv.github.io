@@ -754,5 +754,17 @@
     "red": "BM",
     "corresponsal": "BA4LUA",
     "imagen": "qsl/VR2YEK_1AC4B1.webp"
+  },
+  {
+    "indicativo": "CE3TKG",
+    "codigo": "B792A0",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Chile",
+    "tg": "730",
+    "red": "BM",
+    "corresponsal": "TI4MVV",
+    "imagen": "qsl/CE3TKG_B792A0.webp"
   }
 ]
