@@ -2386,5 +2386,17 @@
     "red": "BM",
     "corresponsal": "KE0DSV",
     "imagen": "qsl/ZS4DB_EB29FD.webp"
+  },
+  {
+    "indicativo": "YO6HF",
+    "codigo": "B2B849",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "16:12",
+    "pais": "Rumanía",
+    "tg": "286100",
+    "red": "BM",
+    "corresponsal": "TB8MAM",
+    "imagen": "qsl/YO6HF_B2B849.webp"
   }
 ]
