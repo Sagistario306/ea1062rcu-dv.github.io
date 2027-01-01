@@ -1630,5 +1630,17 @@
     "red": "ADN",
     "corresponsal": "LZ1BLG",
     "imagen": "qsl/LZ9TT_18B59E.webp"
+  },
+  {
+    "indicativo": "IZ7EXI",
+    "codigo": "1C19B0",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:16",
+    "pais": "Italia",
+    "tg": "22273",
+    "red": "ADN",
+    "corresponsal": "I7STE",
+    "imagen": "qsl/IZ7EXI_1C19B0.webp"
   }
 ]
