@@ -2038,5 +2038,17 @@
     "red": "BM",
     "corresponsal": "KD3BAT",
     "imagen": "qsl/US1GJK_4552E9.webp"
+  },
+  {
+    "indicativo": "ON4AIM",
+    "codigo": "342302",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:46",
+    "pais": "Bélgica",
+    "tg": "2061",
+    "red": "ADN",
+    "corresponsal": "ON7TGN",
+    "imagen": "qsl/ON4AIM_342302.webp"
   }
 ]
