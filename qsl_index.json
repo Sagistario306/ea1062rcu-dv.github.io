@@ -2026,5 +2026,17 @@
     "red": "BM",
     "corresponsal": "KD3BAT",
     "imagen": "qsl/US1GJK_F0158C.webp"
+  },
+  {
+    "indicativo": "US1GJK",
+    "codigo": "4552E9",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:36",
+    "pais": "Ucrania",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KD3BAT",
+    "imagen": "qsl/US1GJK_4552E9.webp"
   }
 ]
