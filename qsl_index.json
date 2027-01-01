@@ -1822,5 +1822,17 @@
     "red": "BM",
     "corresponsal": "F4ALT",
     "imagen": "qsl/LX7DID_C0E7BF.webp"
+  },
+  {
+    "indicativo": "IW6NBX",
+    "codigo": "B7116C",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:01",
+    "pais": "Italia",
+    "tg": "22269",
+    "red": "ADN",
+    "corresponsal": "IZ6YYA",
+    "imagen": "qsl/IW6NBX_B7116C.webp"
   }
 ]
