@@ -2170,5 +2170,17 @@
     "red": "BM",
     "corresponsal": "SA7SVR",
     "imagen": "qsl/5B4ATS_E2EEFC.webp"
+  },
+  {
+    "indicativo": "SA7SVR",
+    "codigo": "B3FDB8",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:38",
+    "pais": "Suecia",
+    "tg": "20208",
+    "red": "BM",
+    "corresponsal": "5B4ATS",
+    "imagen": "qsl/SA7SVR_B3FDB8.webp"
   }
 ]
