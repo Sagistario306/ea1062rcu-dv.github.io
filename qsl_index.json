@@ -910,5 +910,17 @@
     "red": "BM",
     "corresponsal": "CT1FUH",
     "imagen": "qsl/CT7APZ_0A942D.webp"
+  },
+  {
+    "indicativo": "DK6DM",
+    "codigo": "0353BC",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "Alemania",
+    "tg": "262247",
+    "red": "BM",
+    "corresponsal": "DK6DR",
+    "imagen": "qsl/DK6DM_0353BC.webp"
   }
 ]
