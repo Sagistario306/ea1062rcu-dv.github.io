@@ -742,5 +742,17 @@
     "red": "BM",
     "corresponsal": "BA4LUA",
     "imagen": "qsl/VR2YEK_8E4B27.webp"
+  },
+  {
+    "indicativo": "VR2YEK",
+    "codigo": "1AC4B1",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:27",
+    "pais": "Hong Kong",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA4LUA",
+    "imagen": "qsl/VR2YEK_1AC4B1.webp"
   }
 ]
