@@ -886,5 +886,17 @@
     "red": "BM",
     "corresponsal": "TI4MVV",
     "imagen": "qsl/CE3TKG_B44D25.webp"
+  },
+  {
+    "indicativo": "CT1FUH",
+    "codigo": "8092FD",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Portugal",
+    "tg": "268912",
+    "red": "BM",
+    "corresponsal": "CT7APZ",
+    "imagen": "qsl/CT1FUH_8092FD.webp"
   }
 ]
