@@ -1246,5 +1246,17 @@
     "red": "BM",
     "corresponsal": "XE2LVM",
     "imagen": "qsl/JH1OPA_606441.webp"
+  },
+  {
+    "indicativo": "HK5XYE",
+    "codigo": "F32FC3",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:23",
+    "pais": "Colombia",
+    "tg": "73209",
+    "red": "BM",
+    "corresponsal": "HK5AKN",
+    "imagen": "qsl/HK5XYE_F32FC3.webp"
   }
 ]
