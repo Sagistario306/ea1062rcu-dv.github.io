@@ -538,5 +538,17 @@
     "red": "BM",
     "corresponsal": "BA4KUW",
     "imagen": "qsl/BI4KHM_AD8951.webp"
+  },
+  {
+    "indicativo": "BA4KUW",
+    "codigo": "2EA090",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:52",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BI4KHM",
+    "imagen": "qsl/BA4KUW_2EA090.webp"
   }
 ]
