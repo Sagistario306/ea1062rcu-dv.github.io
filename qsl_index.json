@@ -1438,5 +1438,17 @@
     "red": "BM",
     "corresponsal": "UA1ZQN",
     "imagen": "qsl/UN4PD_9C5829.webp"
+  },
+  {
+    "indicativo": "OH3OM",
+    "codigo": "6DA287",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:08",
+    "pais": "Finlandia",
+    "tg": "24433",
+    "red": "BM",
+    "corresponsal": "OH3NK",
+    "imagen": "qsl/OH3OM_6DA287.webp"
   }
 ]
