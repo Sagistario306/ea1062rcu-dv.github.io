@@ -1090,5 +1090,17 @@
     "red": "BM",
     "corresponsal": "VK3BCS",
     "imagen": "qsl/M7EWY_6D34D6.webp"
+  },
+  {
+    "indicativo": "M7EWY",
+    "codigo": "BA939C",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Reino Unido",
+    "tg": "5053",
+    "red": "BM",
+    "corresponsal": "VK3BCS",
+    "imagen": "qsl/M7EWY_BA939C.webp"
   }
 ]
