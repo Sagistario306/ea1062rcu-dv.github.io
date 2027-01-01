@@ -646,5 +646,17 @@
     "red": "BM",
     "corresponsal": "DK5AC",
     "imagen": "qsl/DO3BIG_22EBB6.webp"
+  },
+  {
+    "indicativo": "DO3BIG",
+    "codigo": "DA9087",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:20",
+    "pais": "Alemania",
+    "tg": "262",
+    "red": "BM",
+    "corresponsal": "DK5AC",
+    "imagen": "qsl/DO3BIG_DA9087.webp"
   }
 ]
