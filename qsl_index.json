@@ -1882,5 +1882,17 @@
     "red": "ADN",
     "corresponsal": "SV5SKH",
     "imagen": "qsl/SV0XAL_831080.webp"
+  },
+  {
+    "indicativo": "SV0XAL",
+    "codigo": "8B23D6",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:02",
+    "pais": "Grecia",
+    "tg": "20222",
+    "red": "ADN",
+    "corresponsal": "SV5SKH",
+    "imagen": "qsl/SV0XAL_8B23D6.webp"
   }
 ]
