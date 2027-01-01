@@ -1510,5 +1510,17 @@
     "red": "ADN",
     "corresponsal": "TA2BBE",
     "imagen": "qsl/YM5VKA_6B165A.webp"
+  },
+  {
+    "indicativo": "TA2BBE",
+    "codigo": "8CA452",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:36",
+    "pais": "Turquía",
+    "tg": "286112",
+    "red": "ADN",
+    "corresponsal": "YM5VKA",
+    "imagen": "qsl/TA2BBE_8CA452.webp"
   }
 ]
