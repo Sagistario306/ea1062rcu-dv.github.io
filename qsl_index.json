@@ -994,5 +994,17 @@
     "red": "BM",
     "corresponsal": "HJ7SEB",
     "imagen": "qsl/EB4DDE_02D553.webp"
+  },
+  {
+    "indicativo": "EB4DDE",
+    "codigo": "04C312",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "España",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "HJ7SEB",
+    "imagen": "qsl/EB4DDE_04C312.webp"
   }
 ]
