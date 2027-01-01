@@ -2278,5 +2278,17 @@
     "red": "BM",
     "corresponsal": "BA4SRJ",
     "imagen": "qsl/9M2RTX_18AAFC.webp"
+  },
+  {
+    "indicativo": "9M2RTX",
+    "codigo": "A62377",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "13:53",
+    "pais": "Malasia",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BA4SRJ",
+    "imagen": "qsl/9M2RTX_A62377.webp"
   }
 ]
