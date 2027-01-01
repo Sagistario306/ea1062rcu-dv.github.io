@@ -2314,5 +2314,17 @@
     "red": "BM",
     "corresponsal": "EA5WM",
     "imagen": "qsl/TG8AKV_4998B3.webp"
+  },
+  {
+    "indicativo": "CX3JU",
+    "codigo": "6901D7",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:42",
+    "pais": "Uruguay",
+    "tg": "7487",
+    "red": "BM",
+    "corresponsal": "LU1ETR",
+    "imagen": "qsl/CX3JU_6901D7.webp"
   }
 ]
