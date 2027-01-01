@@ -586,5 +586,17 @@
     "red": "BM",
     "corresponsal": "N5GB",
     "imagen": "qsl/VA7XJC_9F7723.webp"
+  },
+  {
+    "indicativo": "VE2DE",
+    "codigo": "08EA23",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:19",
+    "pais": "Canadá",
+    "tg": "20800",
+    "red": "BM",
+    "corresponsal": "VE2ND",
+    "imagen": "qsl/VE2DE_08EA23.webp"
   }
 ]
