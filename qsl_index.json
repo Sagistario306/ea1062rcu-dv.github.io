@@ -82,5 +82,17 @@
     "red": "BM",
     "corresponsal": "HL5FKP",
     "imagen": "qsl/6K5XHZ_8122F3.webp"
+  },
+  {
+    "indicativo": "6K5XHZ",
+    "codigo": "E72042",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "HL5FKP",
+    "imagen": "qsl/6K5XHZ_E72042.webp"
   }
 ]
