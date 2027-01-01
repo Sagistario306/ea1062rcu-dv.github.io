@@ -1534,5 +1534,17 @@
     "red": "ADN",
     "corresponsal": "YM5VKA",
     "imagen": "qsl/TA2BBE_46D645.webp"
+  },
+  {
+    "indicativo": "EW8RC",
+    "codigo": "776856",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:52",
+    "pais": "Bielorrusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R6OHM",
+    "imagen": "qsl/EW8RC_776856.webp"
   }
 ]
