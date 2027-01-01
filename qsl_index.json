@@ -2014,5 +2014,17 @@
     "red": "BM",
     "corresponsal": "F4EJW",
     "imagen": "qsl/HH2WPC_AD033C.webp"
+  },
+  {
+    "indicativo": "US1GJK",
+    "codigo": "F0158C",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "10:36",
+    "pais": "Ucrania",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KD3BAT",
+    "imagen": "qsl/US1GJK_F0158C.webp"
   }
 ]
