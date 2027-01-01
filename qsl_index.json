@@ -1930,5 +1930,17 @@
     "red": "BM",
     "corresponsal": "YT3VD",
     "imagen": "qsl/YT7ALE_3AFC67.webp"
+  },
+  {
+    "indicativo": "YT7ALE",
+    "codigo": "D66D00",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:49",
+    "pais": "Serbia",
+    "tg": "220008",
+    "red": "BM",
+    "corresponsal": "YT3VD",
+    "imagen": "qsl/YT7ALE_D66D00.webp"
   }
 ]
