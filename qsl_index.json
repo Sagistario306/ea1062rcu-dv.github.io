@@ -1498,5 +1498,17 @@
     "red": "ADN",
     "corresponsal": "TA2BBE",
     "imagen": "qsl/YM5VKA_E6CD85.webp"
+  },
+  {
+    "indicativo": "YM5VKA",
+    "codigo": "6B165A",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:36",
+    "pais": "Turquía",
+    "tg": "286112",
+    "red": "ADN",
+    "corresponsal": "TA2BBE",
+    "imagen": "qsl/YM5VKA_6B165A.webp"
   }
 ]
