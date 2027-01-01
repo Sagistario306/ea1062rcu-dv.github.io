@@ -1042,5 +1042,17 @@
     "red": "BM",
     "corresponsal": "EB4DDE",
     "imagen": "qsl/HJ7SEB_430738.webp"
+  },
+  {
+    "indicativo": "HJ7SEB",
+    "codigo": "6F2770",
+    "modo": "evento",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "Colombia",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EB4DDE",
+    "imagen": "qsl/HJ7SEB_6F2770.webp"
   }
 ]
