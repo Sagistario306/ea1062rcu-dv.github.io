@@ -934,5 +934,17 @@
     "red": "BM",
     "corresponsal": "DK6DR",
     "imagen": "qsl/DK6DM_DF517A.webp"
+  },
+  {
+    "indicativo": "DK6DR",
+    "codigo": "25C56A",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "Alemania",
+    "tg": "262247",
+    "red": "BM",
+    "corresponsal": "DK6DM",
+    "imagen": "qsl/DK6DR_25C56A.webp"
   }
 ]
