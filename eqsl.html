@@ -12,6 +12,10 @@
             --color-texto: #ffffff;
             --color-card: #1a1f3a;
             --color-borde: #2a2f4a;
+            --color-ok: #4caf50;
+            --color-info: #42a5f5;
+            --color-warn: #ff9800;
+            --color-err: #ef5350;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -57,7 +61,7 @@
             border-radius: 5px;
             transition: background 0.3s;
         }
-        .nav-menu a:hover { background: var(--color-primario); }
+        .nav-menu a:hover, .nav-menu a.activo { background: var(--color-primario); }
         .card {
             background: var(--color-card);
             border: 1px solid var(--color-borde);
@@ -92,39 +96,179 @@
             color: rgba(255, 255, 255, 0.5);
             text-transform: none;
         }
-        .btn-buscar {
+        .btn-buscar, .btn-consultar, .btn-accion {
             padding: 15px 30px;
             font-size: 1em;
-            background: linear-gradient(135deg, #1976d2, #42a5f5);
             color: white;
             border: none;
             border-radius: 25px;
             cursor: pointer;
             font-weight: bold;
-            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+        }
+        .btn-buscar {
+            background: linear-gradient(135deg, #1976d2, #42a5f5);
         }
         .btn-buscar:hover {
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(25, 118, 210, 0.4);
         }
         .btn-consultar {
-            padding: 15px 30px;
-            font-size: 1em;
             background: linear-gradient(135deg, #2e7d32, #4caf50);
-            color: white;
-            border: none;
-            border-radius: 25px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: transform 0.2s, box-shadow 0.2s;
         }
         .btn-consultar:hover {
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
         }
+        .btn-secundario {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--color-borde);
+        }
+        .btn-secundario:hover {
+            background: rgba(255, 255, 255, 0.18);
+            transform: translateY(-2px);
+        }
+        .btn-buscar:disabled, .btn-consultar:disabled {
+            opacity: 0.6;
+            cursor: wait;
+            transform: none;
+        }
+        .estado-msg {
+            margin-top: 20px;
+            padding: 14px 18px;
+            border-radius: 10px;
+            font-size: 0.95em;
+            text-align: center;
+            display: none;
+        }
+        .estado-msg.visible { display: block; }
+        .estado-msg.info { background: rgba(66, 165, 245, 0.14); border: 1px solid var(--color-info); color: #bbdefb; }
+        .estado-msg.ok { background: rgba(76, 175, 80, 0.15); border: 1px solid var(--color-ok); color: #c8e6c9; }
+        .estado-msg.warn { background: rgba(255, 152, 0, 0.14); border: 1px solid var(--color-warn); color: #ffe0b2; }
+        .estado-msg.err { background: rgba(239, 83, 80, 0.15); border: 1px solid var(--color-err); color: #ffcdd2; }
+        .qsl-resultado {
+            margin-top: 26px;
+            padding-top: 24px;
+            border-top: 1px solid var(--color-borde);
+            display: none;
+        }
+        .qsl-resultado.visible { display: block; }
+        .qsl-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .qsl-titulo {
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        .qsl-etiqueta {
+            font-size: 0.85em;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            background: rgba(66, 165, 245, 0.2);
+            border: 1px solid var(--color-info);
+            color: #90caf9;
+        }
+        .qsl-etiqueta.evento {
+            background: rgba(255, 215, 0, 0.18);
+            border-color: #ffd54f;
+            color: #ffe082;
+        }
+        .qsl-img-wrap {
+            background: #070b1d;
+            border: 1px solid var(--color-borde);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+        .qsl-img-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .qsl-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .qsl-dato {
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid var(--color-borde);
+            border-radius: 10px;
+            padding: 10px 14px;
+            font-size: 0.9em;
+        }
+        .qsl-dato span {
+            display: block;
+            font-size: 0.78em;
+            opacity: 0.68;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .qsl-acciones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+        .qsl-lista {
+            margin-top: 22px;
+            display: grid;
+            gap: 12px;
+            text-align: left;
+        }
+        .qsl-item {
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid var(--color-borde);
+            border-radius: 12px;
+            padding: 14px 18px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .qsl-item-info {
+            font-size: 0.92em;
+        }
+        .qsl-item-info strong {
+            color: #90caf9;
+            margin-right: 6px;
+        }
+        .qsl-item-info .modo-ev {
+            color: #ffe082;
+            font-weight: bold;
+        }
+        .btn-mini {
+            padding: 9px 18px;
+            font-size: 0.88em;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #1976d2, #42a5f5);
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn-mini:hover {
+            opacity: 0.92;
+        }
         .detection-section {
             text-align: center;
-            padding: 40px 20px;
+            padding: 40px 25px;
         }
         .detection-section h2 {
             font-size: 2em;
@@ -136,7 +280,7 @@
         }
         .detection-section p {
             opacity: 0.8;
-            margin-bottom: 25px;
+            margin-bottom: 10px;
         }
         .steps-box {
             background: rgba(0, 0, 0, 0.3);
@@ -155,12 +299,8 @@
             padding-left: 25px;
             line-height: 2;
         }
-        .steps-box li {
-            margin-bottom: 10px;
-        }
-        .steps-box strong {
-            color: var(--color-secundario);
-        }
+        .steps-box li { margin-bottom: 10px; }
+        .steps-box strong { color: var(--color-secundario); }
         .swl-note {
             background: rgba(255, 152, 0, 0.1);
             border: 1px solid #ff9800;
@@ -169,22 +309,15 @@
             margin-top: 25px;
             font-size: 0.9em;
         }
-        .swl-note strong {
-            color: #ff9800;
-        }
+        .swl-note strong { color: #ff9800; }
         .info-text {
             text-align: center;
-            opacity: 0.7;
+            opacity: 0.78;
             font-size: 0.9em;
-            margin: 15px 0;
+            margin: 15px 0 0;
         }
-        .info-text a {
-            color: var(--color-secundario);
-            text-decoration: none;
-        }
-        .info-text a:hover {
-            text-decoration: underline;
-        }
+        .info-text a { color: var(--color-secundario); text-decoration: none; }
+        .info-text a:hover { text-decoration: underline; }
         footer {
             text-align: center;
             margin-top: 50px;
@@ -192,20 +325,15 @@
             opacity: 0.7;
             font-size: 0.9em;
         }
-        .nav-links {
-            text-align: center;
-            margin: 20px 0;
-        }
-        .nav-links a {
-            color: var(--color-secundario);
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        .nav-links a:hover {
-            text-decoration: underline;
+        .nav-links { text-align: center; margin: 20px 0; }
+        .nav-links a { color: var(--color-secundario); text-decoration: none; margin: 0 10px; }
+        .nav-links a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            .card { padding: 24px 18px; }
+            .search-box input { width: 100%; }
         }
     </style>
-</head>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
 <body>
     <div class="container">
         <header>
@@ -213,12 +341,12 @@
                 <span class="titulo-icono">📡</span>
                 <span class="titulo-texto">EA1062RCU · Digital Voice</span>
             </h1>
-            <p class="subtitle">Sistema eQSL para DMR - ADN Systems</p>
+            <p class="subtitle">Sistema eQSL para DMR · ADN Systems · BrandMeister · Argentina Network</p>
         </header>
 
         <nav class="nav-menu">
             <a href="index.html">🏠 Inicio</a>
-            <a href="eqsl.html">📥 Descarga tu eQSL</a>
+            <a href="eqsl.html" class="activo">📥 Descarga tu eQSL</a>
             <a href="mistarjetas.html">🎴 Mis tarjetas</a>
             <a href="estadisticas.html">📊 Estadísticas</a>
             <a href="club.html">🏆 DX Honor Roll</a>
@@ -227,29 +355,53 @@
 
         <div class="card">
             <div class="search-box">
-                <input type="text" id="callsign" placeholder="TU INDICATIVO" maxlength="10">
-                <input type="text" id="codigo" placeholder="CÓDIGO" maxlength="20">
+                <input type="text" id="callsign" placeholder="TU INDICATIVO" maxlength="12" autocomplete="off">
+                <input type="text" id="codigo" placeholder="CÓDIGO" maxlength="20" autocomplete="off">
             </div>
             <div style="text-align: center;">
-                <button class="btn-buscar" onclick="buscarQSL()">🔍 BUSCAR MI eQSL</button>
+                <button type="button" class="btn-buscar" id="btn-buscar" onclick="buscarQSL()">🔍 BUSCAR MI eQSL</button>
             </div>
+
+            <div id="msg-busqueda" class="estado-msg" role="status" aria-live="polite"></div>
+
+            <div id="qsl-resultado" class="qsl-resultado" aria-live="polite">
+                <div class="qsl-header">
+                    <div class="qsl-titulo" id="qsl-titulo"></div>
+                    <span class="qsl-etiqueta" id="qsl-etiqueta"></span>
+                </div>
+                <div class="qsl-img-wrap">
+                    <img id="qsl-img" src="" alt="Tarjeta eQSL EA1062RCU">
+                </div>
+                <div class="qsl-meta" id="qsl-meta"></div>
+                <div class="qsl-acciones">
+                    <a id="btn-descargar" class="btn-accion btn-consultar" href="#" download>⬇️ DESCARGAR eQSL (.WEBP)</a>
+                    <button type="button" class="btn-accion btn-secundario" id="btn-copiar-enlace" onclick="copiarEnlaceDirecto()">🔗 COPIAR ENLACE</button>
+                </div>
+                <div id="otras-tarjetas-wrap" style="margin-top: 22px; display: none;">
+                    <p style="font-size: 0.9em; opacity: 0.85; margin-bottom: 10px; text-align: center;">Otras tarjetas disponibles para este indicativo:</p>
+                    <div id="otras-tarjetas-lista" class="qsl-lista"></div>
+                </div>
+            </div>
+
             <p class="info-text">
-                ¿Sin código? Usa «¿Fui detectado?» más abajo y revisa los comentarios de tu tarjeta en eQSL.cc.<br>
-                ¿Sin cuenta eQSL? Pide tu código al bot: <a href="https://t.me/ea1062rcu_eqsl_bot" target="_blank">@ea1062rcu_eqsl_bot</a>
+                ¿Sin código? Usa «¿Fui detectado?» más abajo o revisa tu tarjeta por QR.<br>
+                ¿Necesitas ayuda? Escribe al bot: <a href="https://t.me/ea1062rcu_eqsl_bot" target="_blank" rel="noopener noreferrer">@ea1062rcu_eqsl_bot</a>
             </p>
         </div>
 
         <div class="card detection-section">
             <h2>🔍 ¿Fui detectado?</h2>
-            <p>¿No tienes código? Consulta aquí si el bot te escuchó este mes.</p>
+            <p>¿No tienes tu código? Consulta aquí todas las eQSLs publicadas para tu indicativo.</p>
             <div class="search-box" style="margin: 25px 0;">
-                <input type="text" id="callsign-detect" placeholder="TU INDICATIVO" maxlength="10">
+                <input type="text" id="callsign-detect" placeholder="TU INDICATIVO" maxlength="12" autocomplete="off">
             </div>
-            <button class="btn-consultar" onclick="consultarDeteccion()">🔍 CONSULTAR DETECCIÓN</button>
+            <button type="button" class="btn-consultar" id="btn-consultar" onclick="consultarDeteccion()">🔍 CONSULTAR DETECCIÓN</button>
+            <div id="msg-deteccion" class="estado-msg" role="status" aria-live="polite"></div>
+            <div id="lista-deteccion" class="qsl-lista"></div>
         </div>
 
         <div class="nav-links">
-            <a href="index.html">← Inicio</a> · 
+            <a href="index.html">← Inicio</a> ·
             <a href="estadisticas.html">📊 Estadísticas</a>
         </div>
 
@@ -259,7 +411,7 @@
                 <ol>
                     <li>Entra en <strong>QRZ.com</strong> e inicia sesión.</li>
                     <li>Ve a <strong>Logbook → Add QSO</strong>.</li>
-                    <li>Escribe: callsign <strong>EA1062RCU</strong>, fecha del reporte, banda <strong>70CM</strong>, modo <strong>DMR</strong>.</li>
+                    <li>Escribe: callsign <strong>EA1062RCU</strong>, fecha del reporte, banda <strong>70CM</strong>, modo <strong>DMR</strong>, frecuencia <strong>435.000 MHz</strong>.</li>
                     <li>Guarda. ¡Listo! Tu próxima tarjeta queda garantizada. 73</li>
                 </ol>
                 <p style="margin-top: 20px; opacity: 0.9;">
@@ -268,108 +420,416 @@
             </div>
 
             <div class="swl-note">
-                <strong>⚠️ SWL RPT (heard, not worked):</strong> EA1062RCU es una estación SWL — te escuchamos por DMR, no hubo QSO bilateral. Confirma tu código en QRZ.com y entras al DX Honor Roll.
+                <strong>⚠️ SWL RPT (heard, not worked):</strong> EA1062RCU es una estación SWL — te escuchamos por DMR, no hubo QSO bilateral con nuestra estación. Confirma tu código en QRZ.com y entras al DX Honor Roll.
             </div>
         </div>
 
         <footer>
             <p>📡 Digital Voice · 🌐 DX Honor Roll</p>
-            <p>© 2026 EA1062RCU · Sagistario306</p>
+            <p>© 2027 EA1062RCU · Sagistario306</p>
         </footer>
     </div>
 
     <!-- ========================================== -->
-    <!-- SCRIPTS DE FUNCIONALIDAD -->
-    <!-- ========================================== -->
-    <script>
-        function buscarQSL() {
-            const callsign = document.getElementById('callsign').value.trim().toUpperCase();
-            const codigo = document.getElementById('codigo').value.trim().toUpperCase();
-            
-            if (!callsign) {
-                alert('⚠️ Por favor ingresa tu indicativo');
-                return;
-            }
-            if (!codigo) {
-                alert('⚠️ Por favor ingresa el código de tu tarjeta');
-                return;
-            }
-            
-            // Redirección a la página de la tarjeta (cuando esté implementada)
-            // window.location.href = `tarjeta.html?call=${callsign}&code=${codigo}`;
-            alert(`Buscando eQSL para ${callsign} con código ${codigo}...\n\n(Conectando con el sistema DV)`);
-        }
-        
-        function consultarDeteccion() {
-            const callsign = document.getElementById('callsign-detect').value.trim().toUpperCase();
-            
-            if (!callsign) {
-                alert('⚠️ Por favor ingresa tu indicativo');
-                return;
-            }
-            
-            alert(`Consultando si ${callsign} fue detectado este mes...\n\n(Conectando con el sistema DV)`);
-        }
-        
-        // Permitir búsqueda con Enter
-        document.getElementById('callsign').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') buscarQSL();
-        });
-        document.getElementById('codigo').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') buscarQSL();
-        });
-        document.getElementById('callsign-detect').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') consultarDeteccion();
-        });
-    </script>
-
-    <!-- ========================================== -->
-    <!-- SENSOR DV-WATCHDOG (Write-Back) -->
+    <!-- SENSOR DV-WATCHDOG (Write-Back)            -->
     <!-- ========================================== -->
     <script>
     (function() {
-      // 🔧 URL de tu Google Apps Script (ya configurada)
-      var WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbwWSjoHeZUuOXtXh9Y-mvGjLR21v9T1XbBNztp60dkuci84e9l5-tb09h2uuhw9thE12w/exec';
-      
-      function registrarDescarga(call, codigo) {
-        if (!call || !codigo) return;
-        
-        // Evitar doble registro en el mismo navegador
-        var key = 'dv_descargado_' + call + '_' + codigo;
-        if (localStorage.getItem(key)) {
-            console.log('ℹ️ Sensor DV: Ya registrado previamente para', call);
-            return;
-        }
-        
-        console.log('📡 Sensor DV: Enviando registro para', call, codigo);
-        
-        fetch(WEBHOOK_URL, {
-          method: 'POST',
-          mode: 'no-cors', // Crucial para evitar errores CORS en el navegador
-          headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify({ call: call, code: codigo })
-        }).then(function() {
-          localStorage.setItem(key, '1');
-          console.log('✅ Sensor DV: Descarga registrada exitosamente para', call);
-        }).catch(function(err) {
-          console.error('❌ Sensor DV: Error registrando descarga:', err);
-        });
-      }
+        var WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbwWSjoHeZUuOXtXh9Y-mvGjLR21v9T1XbBNztp60dkuci84e9l5-tb09h2uuhw9thE12w/exec';
 
-      // Detectar cuando la página carga con parámetros en la URL
-      document.addEventListener('DOMContentLoaded', function() {
-        var urlParams = new URLSearchParams(window.location.search);
-        var call = urlParams.get('call');
-        var code = urlParams.get('code');
-        
-        if (call && code) {
-          console.log('🔍 Parámetros detectados: call=', call, 'code=', code);
-          // Registrar después de 3 segundos (cuando el usuario ya vio la tarjeta)
-          setTimeout(function() {
-            registrarDescarga(call, code);
-          }, 3000);
+        window.registrarDescargaDV = function(call, codigo) {
+            var callUp = String(call || '').trim().toUpperCase();
+            var codUp = String(codigo || '').trim().toUpperCase();
+            if (!callUp || !codUp) return;
+
+            var key = 'dv_descargado_' + callUp + '_' + codUp;
+            try {
+                if (localStorage.getItem(key)) return;
+            } catch (e) {}
+
+            fetch(WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ call: callUp, code: codUp })
+            }).then(function() {
+                try { localStorage.setItem(key, '1'); } catch (e) {}
+            }).catch(function(err) {
+                console.error('Sensor DV: Error registrando descarga:', err);
+            });
+        };
+    })();
+    </script>
+
+    <!-- ========================================== -->
+    <!-- CONSULTA REAL A qsl_index.json + DESCARGA  -->
+    <!-- ========================================== -->
+    <script>
+    (function() {
+        var _cacheIndice = null;
+        var _cacheTs = 0;
+        var _tarjetaActual = null;
+        var _timerSensor = null;
+
+        function limpiarTexto(valor) {
+            return String(valor || '').trim().toUpperCase();
         }
-      });
+
+        function mostrarMsg(id, tipo, texto) {
+            var el = document.getElementById(id);
+            if (!el) return;
+            if (!texto) {
+                el.textContent = '';
+                el.className = 'estado-msg';
+                return;
+            }
+            el.textContent = texto;
+            el.className = 'estado-msg visible ' + (tipo || 'info');
+        }
+
+        function esRutaImagenSegura(ruta) {
+            var s = String(ruta || '').trim();
+            if (!s) return false;
+            if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(s)) return false;
+            if (s.indexOf('..') !== -1) return false;
+            return /^qsl\/[A-Z0-9/_-]+\.webp$/i.test(s);
+        }
+
+        function cargarIndice(forzar) {
+            var ahora = Date.now();
+            if (!forzar && _cacheIndice !== null && (ahora - _cacheTs) < 30000) {
+                return Promise.resolve({ ok: true, items: _cacheIndice, sinIndice: false });
+            }
+            return fetch('qsl_index.json?t=' + ahora, { cache: 'no-store' })
+                .then(function(resp) {
+                    if (resp.status === 404) {
+                        return { ok: true, items: [], sinIndice: true };
+                    }
+                    if (!resp.ok) {
+                        throw new Error('HTTP ' + resp.status);
+                    }
+                    return resp.json().then(function(data) {
+                        var lista = Array.isArray(data) ? data : [];
+                        _cacheIndice = lista;
+                        _cacheTs = Date.now();
+                        return { ok: true, items: lista, sinIndice: false };
+                    });
+                });
+        }
+
+        function probarImagenDirecta(ruta) {
+            return new Promise(function(resolve) {
+                var img = new Image();
+                img.onload = function() { resolve(true); };
+                img.onerror = function() { resolve(false); };
+                img.src = ruta + '?t=' + Date.now();
+            });
+        }
+
+        function construirDato(etiqueta, valor) {
+            var box = document.createElement('div');
+            box.className = 'qsl-dato';
+            var sp = document.createElement('span');
+            sp.textContent = etiqueta;
+            var txt = document.createTextNode(String(valor || '—'));
+            box.appendChild(sp);
+            box.appendChild(txt);
+            return box;
+        }
+
+        function construirItemLista(entry, onVer) {
+            var row = document.createElement('div');
+            row.className = 'qsl-item';
+
+            var info = document.createElement('div');
+            info.className = 'qsl-item-info';
+
+            var callEl = document.createElement('strong');
+            callEl.textContent = limpiarTexto(entry.indicativo) + ' · ' + limpiarTexto(entry.codigo);
+            info.appendChild(callEl);
+
+            var modo = String(entry.modo || 'mensual').toLowerCase();
+            var modoEl = document.createElement('span');
+            if (modo === 'evento') {
+                modoEl.className = 'modo-ev';
+                modoEl.textContent = ' [EVENTO]';
+            } else {
+                modoEl.textContent = ' [Mensual]';
+            }
+            info.appendChild(modoEl);
+
+            var detalles = [];
+            if (entry.fecha) detalles.push(entry.fecha + (entry.hora_utc ? ' ' + entry.hora_utc + ' UTC' : ''));
+            if (entry.red) detalles.push(entry.red + (entry.tg ? ' TG ' + entry.tg : ''));
+            if (entry.pais) detalles.push(entry.pais);
+            if (detalles.length) {
+                info.appendChild(document.createTextNode(' — ' + detalles.join(' · ')));
+            }
+
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn-mini';
+            btn.textContent = 'Ver / Descargar';
+            btn.onclick = function() { onVer(entry); };
+
+            row.appendChild(info);
+            row.appendChild(btn);
+            return row;
+        }
+
+        function renderizarTarjeta(entry, todasDelIndicativo) {
+            _tarjetaActual = entry;
+            var call = limpiarTexto(entry.indicativo);
+            var cod = limpiarTexto(entry.codigo);
+            var modo = String(entry.modo || 'mensual').toLowerCase();
+            var rutaImg = esRutaImagenSegura(entry.imagen) ? entry.imagen : ('qsl/' + call + '_' + cod + '.webp');
+
+            document.getElementById('qsl-titulo').textContent = 'eQSL · ' + call + ' · ' + cod;
+            var etq = document.getElementById('qsl-etiqueta');
+            if (modo === 'evento') {
+                etq.textContent = 'EDICIÓN EVENTO';
+                etq.className = 'qsl-etiqueta evento';
+            } else {
+                etq.textContent = 'LÁMINA MENSUAL';
+                etq.className = 'qsl-etiqueta';
+            }
+
+            var imgEl = document.getElementById('qsl-img');
+            imgEl.src = rutaImg;
+            imgEl.alt = 'eQSL ' + call + ' código ' + cod;
+            imgEl.onerror = function() {
+                mostrarMsg('msg-busqueda', 'warn', 'La tarjeta aparece en el índice, pero la imagen (' + rutaImg + ') aún no está disponible en GitHub.');
+            };
+
+            var metaEl = document.getElementById('qsl-meta');
+            metaEl.innerHTML = '';
+            metaEl.appendChild(construirDato('Indicativo', call));
+            metaEl.appendChild(construirDato('Código', cod));
+            metaEl.appendChild(construirDato('Fecha / UTC', (entry.fecha || '—') + (entry.hora_utc ? ' · ' + entry.hora_utc + ' UTC' : '')));
+            metaEl.appendChild(construirDato('Red / TG', (entry.red || 'DMR') + (entry.tg ? ' (TG ' + entry.tg + ')' : '')));
+            metaEl.appendChild(construirDato('País', entry.pais || '—'));
+            if (entry.corresponsal) {
+                metaEl.appendChild(construirDato('QSO oído', call + ' ↔ ' + limpiarTexto(entry.corresponsal)));
+            }
+
+            var btnDesc = document.getElementById('btn-descargar');
+            btnDesc.href = rutaImg;
+            btnDesc.setAttribute('download', 'QSL_' + call + '_' + cod + '.webp');
+            btnDesc.onclick = function() {
+                if (typeof window.registrarDescargaDV === 'function') {
+                    window.registrarDescargaDV(call, cod);
+                }
+            };
+
+            var otrasWrap = document.getElementById('otras-tarjetas-wrap');
+            var otrasLista = document.getElementById('otras-tarjetas-lista');
+            otrasLista.innerHTML = '';
+            var otras = (todasDelIndicativo || []).filter(function(item) {
+                return limpiarTexto(item.codigo) !== cod;
+            });
+            if (otras.length > 0) {
+                otras.forEach(function(item) {
+                    otrasLista.appendChild(construirItemLista(item, function(elegida) {
+                        document.getElementById('callsign').value = limpiarTexto(elegida.indicativo);
+                        document.getElementById('codigo').value = limpiarTexto(elegida.codigo);
+                        renderizarTarjeta(elegida, todasDelIndicativo);
+                        mostrarMsg('msg-busqueda', 'ok', 'Tarjeta cargada correctamente.');
+                    }));
+                });
+                otrasWrap.style.display = 'block';
+            } else {
+                otrasWrap.style.display = 'none';
+            }
+
+            document.getElementById('qsl-resultado').classList.add('visible');
+
+            if (_timerSensor) clearTimeout(_timerSensor);
+            _timerSensor = setTimeout(function() {
+                if (typeof window.registrarDescargaDV === 'function') {
+                    window.registrarDescargaDV(call, cod);
+                }
+            }, 3000);
+        }
+
+        function ocultarResultado() {
+            _tarjetaActual = null;
+            document.getElementById('qsl-resultado').classList.remove('visible');
+        }
+
+        window.buscarQSL = function() {
+            var callInput = document.getElementById('callsign');
+            var codInput = document.getElementById('codigo');
+            var btn = document.getElementById('btn-buscar');
+            var callsign = limpiarTexto(callInput.value);
+            var codigo = limpiarTexto(codInput.value);
+
+            callInput.value = callsign;
+            codInput.value = codigo;
+
+            if (!callsign) {
+                ocultarResultado();
+                mostrarMsg('msg-busqueda', 'warn', 'Por favor ingresa tu indicativo.');
+                callInput.focus();
+                return;
+            }
+            if (!codigo) {
+                ocultarResultado();
+                mostrarMsg('msg-busqueda', 'warn', 'Por favor ingresa el código de tu tarjeta.');
+                codInput.focus();
+                return;
+            }
+
+            btn.disabled = true;
+            mostrarMsg('msg-busqueda', 'info', 'Buscando ' + callsign + ' · ' + codigo + ' en el índice publicado...');
+
+            cargarIndice(true)
+                .then(function(res) {
+                    var delIndicativo = res.items.filter(function(item) {
+                        return limpiarTexto(item.indicativo) === callsign;
+                    });
+                    var exacta = delIndicativo.find(function(item) {
+                        return limpiarTexto(item.codigo) === codigo;
+                    });
+
+                    if (exacta) {
+                        renderizarTarjeta(exacta, delIndicativo);
+                        mostrarMsg('msg-busqueda', 'ok', 'Tarjeta encontrada. Ya puedes previsualizarla y descargarla.');
+                        return;
+                    }
+
+                    // Respaldo directo si la imagen fue subida aunque el índice aún no se actualice
+                    var rutaFallback = 'qsl/' + callsign + '_' + codigo + '.webp';
+                    return probarImagenDirecta(rutaFallback).then(function(existe) {
+                        if (existe) {
+                            renderizarTarjeta({
+                                indicativo: callsign,
+                                codigo: codigo,
+                                modo: 'mensual',
+                                imagen: rutaFallback
+                            }, delIndicativo);
+                            mostrarMsg('msg-busqueda', 'ok', 'Tarjeta encontrada y lista para descargar.');
+                            return;
+                        }
+                        ocultarResultado();
+                        if (res.sinIndice) {
+                            mostrarMsg('msg-busqueda', 'warn', 'Aún no hay tarjetas publicadas en el índice web (qsl_index.json). Si te llegó tu código hace unos momentos, vuelve a intentarlo en unos minutos.');
+                        } else if (delIndicativo.length > 0) {
+                            mostrarMsg('msg-busqueda', 'err', 'No coincide el código ' + codigo + ' para ' + callsign + '. Usa «¿Fui detectado?» abajo para ver las ' + delIndicativo.length + ' tarjeta(s) publicadas de este indicativo.');
+                        } else {
+                            mostrarMsg('msg-busqueda', 'err', 'No se encontró ninguna eQSL para ' + callsign + ' con código ' + codigo + '. Verifica ambos datos o consulta en «¿Fui detectado?».');
+                        }
+                    });
+                })
+                .catch(function(err) {
+                    ocultarResultado();
+                    mostrarMsg('msg-busqueda', 'err', 'No se pudo leer qsl_index.json (' + err.message + '). Intenta recargar la página en unos segundos.');
+                })
+                .finally(function() {
+                    btn.disabled = false;
+                });
+        };
+
+        window.consultarDeteccion = function() {
+            var input = document.getElementById('callsign-detect');
+            var btn = document.getElementById('btn-consultar');
+            var listaEl = document.getElementById('lista-deteccion');
+            var callsign = limpiarTexto(input.value);
+            input.value = callsign;
+            listaEl.innerHTML = '';
+
+            if (!callsign) {
+                mostrarMsg('msg-deteccion', 'warn', 'Por favor ingresa tu indicativo.');
+                input.focus();
+                return;
+            }
+
+            btn.disabled = true;
+            mostrarMsg('msg-deteccion', 'info', 'Consultando tarjetas publicadas para ' + callsign + '...');
+
+            cargarIndice(true)
+                .then(function(res) {
+                    if (res.sinIndice) {
+                        mostrarMsg('msg-deteccion', 'warn', 'Aún no hay tarjetas publicadas en la web (qsl_index.json). Intenta nuevamente cuando el bot publique las primeras eQSLs.');
+                        return;
+                    }
+                    var encontradas = res.items.filter(function(item) {
+                        return limpiarTexto(item.indicativo) === callsign;
+                    });
+                    encontradas.sort(function(a, b) {
+                        var fa = String(a.fecha || '') + ' ' + String(a.hora_utc || '');
+                        var fb = String(b.fecha || '') + ' ' + String(b.hora_utc || '');
+                        return fb.localeCompare(fa);
+                    });
+
+                    if (encontradas.length === 0) {
+                        mostrarMsg('msg-deteccion', 'info', 'No hay tarjetas publicadas todavía para ' + callsign + '. Si saliste recientemente en DMR, espera unos minutos o consulta en @ea1062rcu_eqsl_bot.');
+                        return;
+                    }
+
+                    mostrarMsg('msg-deteccion', 'ok', 'Se encontraron ' + encontradas.length + ' tarjeta(s) para ' + callsign + '. Pulsa «Ver / Descargar» para abrirla.');
+                    encontradas.forEach(function(item) {
+                        listaEl.appendChild(construirItemLista(item, function(elegida) {
+                            document.getElementById('callsign').value = limpiarTexto(elegida.indicativo);
+                            document.getElementById('codigo').value = limpiarTexto(elegida.codigo);
+                            renderizarTarjeta(elegida, encontradas);
+                            mostrarMsg('msg-busqueda', 'ok', 'Tarjeta cargada correctamente.');
+                            document.getElementById('qsl-resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }));
+                    });
+                })
+                .catch(function(err) {
+                    mostrarMsg('msg-deteccion', 'err', 'Error consultando qsl_index.json (' + err.message + '). Intenta de nuevo.');
+                })
+                .finally(function() {
+                    btn.disabled = false;
+                });
+        };
+
+        window.copiarEnlaceDirecto = function() {
+            if (!_tarjetaActual) return;
+            var call = limpiarTexto(_tarjetaActual.indicativo);
+            var cod = limpiarTexto(_tarjetaActual.codigo);
+            var base = window.location.origin + window.location.pathname;
+            var url = base + '?call=' + encodeURIComponent(call) + '&code=' + encodeURIComponent(cod);
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(function() {
+                    mostrarMsg('msg-busqueda', 'ok', 'Enlace directo copiado: ' + url);
+                }).catch(function() {
+                    mostrarMsg('msg-busqueda', 'info', 'Enlace directo: ' + url);
+                });
+            } else {
+                mostrarMsg('msg-busqueda', 'info', 'Enlace directo: ' + url);
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('callsign').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') window.buscarQSL();
+            });
+            document.getElementById('codigo').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') window.buscarQSL();
+            });
+            document.getElementById('callsign-detect').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') window.consultarDeteccion();
+            });
+
+            var params = new URLSearchParams(window.location.search);
+            var call = limpiarTexto(params.get('call'));
+            var code = limpiarTexto(params.get('code'));
+            if (call) {
+                document.getElementById('callsign').value = call;
+                document.getElementById('callsign-detect').value = call;
+            }
+            if (code) {
+                document.getElementById('codigo').value = code;
+            }
+            if (call && code) {
+                window.buscarQSL();
+            } else if (call) {
+                window.consultarDeteccion();
+            }
+        });
     })();
     </script>
 </body>
