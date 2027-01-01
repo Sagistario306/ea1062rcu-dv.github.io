@@ -1162,5 +1162,17 @@
     "red": "BM",
     "corresponsal": "NN4H",
     "imagen": "qsl/W1JOP_9B839C.webp"
+  },
+  {
+    "indicativo": "ZL1FS",
+    "codigo": "09494D",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Nueva Zelanda",
+    "tg": "95",
+    "red": "BM",
+    "corresponsal": "G1ZQC",
+    "imagen": "qsl/ZL1FS_09494D.webp"
   }
 ]
