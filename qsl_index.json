@@ -22,5 +22,17 @@
     "red": "BM",
     "corresponsal": "KD3ECB",
     "imagen": "qsl/W4CVR_0F541D.webp"
+  },
+  {
+    "indicativo": "XE2LVM",
+    "codigo": "DC792D",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "México",
+    "tg": "33451",
+    "red": "BM",
+    "corresponsal": "W6COR",
+    "imagen": "qsl/XE2LVM_DC792D.webp"
   }
 ]
