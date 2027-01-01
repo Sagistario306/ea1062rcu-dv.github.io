@@ -2290,5 +2290,17 @@
     "red": "BM",
     "corresponsal": "BA4SRJ",
     "imagen": "qsl/9M2RTX_A62377.webp"
+  },
+  {
+    "indicativo": "TG8AKV",
+    "codigo": "B07A6E",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:35",
+    "pais": "Guatemala",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EA5WM",
+    "imagen": "qsl/TG8AKV_B07A6E.webp"
   }
 ]
