@@ -1318,5 +1318,17 @@
     "red": "BM",
     "corresponsal": "JA2TNS",
     "imagen": "qsl/DU1SH_E29B05.webp"
+  },
+  {
+    "indicativo": "JA2TNS",
+    "codigo": "8E0061",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "02:07",
+    "pais": "Japón",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "DU1SH",
+    "imagen": "qsl/JA2TNS_8E0061.webp"
   }
 ]
