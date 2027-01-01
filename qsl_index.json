@@ -1678,5 +1678,17 @@
     "red": "ADN",
     "corresponsal": "IZ7EXI",
     "imagen": "qsl/I7STE_7BB79A.webp"
+  },
+  {
+    "indicativo": "PD0EJN",
+    "codigo": "70270C",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:15",
+    "pais": "Países Bajos",
+    "tg": "204",
+    "red": "BM",
+    "corresponsal": "PD1LOI",
+    "imagen": "qsl/PD0EJN_70270C.webp"
   }
 ]
