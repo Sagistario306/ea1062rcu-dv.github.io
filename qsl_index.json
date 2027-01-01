@@ -1114,5 +1114,17 @@
     "red": "BM",
     "corresponsal": "K0EHT",
     "imagen": "qsl/N7ZLP_08800B.webp"
+  },
+  {
+    "indicativo": "NN4H",
+    "codigo": "A67212",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "EE.UU.",
+    "tg": "3121232",
+    "red": "BM",
+    "corresponsal": "W1JOP",
+    "imagen": "qsl/NN4H_A67212.webp"
   }
 ]
