@@ -718,5 +718,17 @@
     "red": "BM",
     "corresponsal": "KD3ECB",
     "imagen": "qsl/VK3XKU_B7A8C7.webp"
+  },
+  {
+    "indicativo": "VK3XKU",
+    "codigo": "EA8AFC",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:26",
+    "pais": "Australia",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KD3ECB",
+    "imagen": "qsl/VK3XKU_EA8AFC.webp"
   }
 ]
