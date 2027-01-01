@@ -634,5 +634,17 @@
     "red": "BM",
     "corresponsal": "VE2DE",
     "imagen": "qsl/VE2ND_C19803.webp"
+  },
+  {
+    "indicativo": "DO3BIG",
+    "codigo": "22EBB6",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:20",
+    "pais": "Alemania",
+    "tg": "262",
+    "red": "BM",
+    "corresponsal": "DK5AC",
+    "imagen": "qsl/DO3BIG_22EBB6.webp"
   }
 ]
