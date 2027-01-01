@@ -1894,5 +1894,17 @@
     "red": "ADN",
     "corresponsal": "SV5SKH",
     "imagen": "qsl/SV0XAL_8B23D6.webp"
+  },
+  {
+    "indicativo": "HB9TUO",
+    "codigo": "F9DAF6",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "09:17",
+    "pais": "Suiza",
+    "tg": "222222",
+    "red": "ADN",
+    "corresponsal": "IU4EBH",
+    "imagen": "qsl/HB9TUO_F9DAF6.webp"
   }
 ]
