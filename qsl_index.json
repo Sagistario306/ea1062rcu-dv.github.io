@@ -2122,5 +2122,17 @@
     "red": "BM",
     "corresponsal": "OZ9RF",
     "imagen": "qsl/OZ2AK_D3992C.webp"
+  },
+  {
+    "indicativo": "OZ9RF",
+    "codigo": "13CC62",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "11:10",
+    "pais": "Dinamarca",
+    "tg": "238",
+    "red": "BM",
+    "corresponsal": "OZ2AK",
+    "imagen": "qsl/OZ9RF_13CC62.webp"
   }
 ]
