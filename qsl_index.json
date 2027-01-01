@@ -958,5 +958,17 @@
     "red": "BM",
     "corresponsal": "DK6DM",
     "imagen": "qsl/DK6DR_77C47C.webp"
+  },
+  {
+    "indicativo": "DO1YE",
+    "codigo": "0DA84F",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Alemania",
+    "tg": "26242",
+    "red": "BM",
+    "corresponsal": "PA1DL",
+    "imagen": "qsl/DO1YE_0DA84F.webp"
   }
 ]
