@@ -346,5 +346,17 @@
     "red": "ADN",
     "corresponsal": "YV2CM",
     "imagen": "qsl/PY2ZYV_F626EE.webp"
+  },
+  {
+    "indicativo": "PY2ZYV",
+    "codigo": "72F5DA",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Brasil",
+    "tg": "73411",
+    "red": "ADN",
+    "corresponsal": "YV2CM",
+    "imagen": "qsl/PY2ZYV_72F5DA.webp"
   }
 ]
