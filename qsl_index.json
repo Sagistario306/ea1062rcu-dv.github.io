@@ -1642,5 +1642,17 @@
     "red": "ADN",
     "corresponsal": "I7STE",
     "imagen": "qsl/IZ7EXI_1C19B0.webp"
+  },
+  {
+    "indicativo": "IZ7EXI",
+    "codigo": "B91F5A",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:16",
+    "pais": "Italia",
+    "tg": "22273",
+    "red": "ADN",
+    "corresponsal": "I7STE",
+    "imagen": "qsl/IZ7EXI_B91F5A.webp"
   }
 ]
