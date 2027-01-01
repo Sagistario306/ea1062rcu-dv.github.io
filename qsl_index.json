@@ -1186,5 +1186,17 @@
     "red": "BM",
     "corresponsal": "G1ZQC",
     "imagen": "qsl/ZL1FS_CA4DF0.webp"
+  },
+  {
+    "indicativo": "PA1DL",
+    "codigo": "076D05",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Países Bajos",
+    "tg": "26242",
+    "red": "BM",
+    "corresponsal": "DO1YE",
+    "imagen": "qsl/PA1DL_076D05.webp"
   }
 ]
