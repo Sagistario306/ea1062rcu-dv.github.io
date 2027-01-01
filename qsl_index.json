@@ -334,5 +334,17 @@
     "red": "BM",
     "corresponsal": "YC0AXC",
     "imagen": "qsl/YC9DN_AB1AF0.webp"
+  },
+  {
+    "indicativo": "PY2ZYV",
+    "codigo": "F626EE",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "Brasil",
+    "tg": "73411",
+    "red": "ADN",
+    "corresponsal": "YV2CM",
+    "imagen": "qsl/PY2ZYV_F626EE.webp"
   }
 ]
