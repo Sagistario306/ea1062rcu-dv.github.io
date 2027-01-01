@@ -454,5 +454,17 @@
     "red": "BM",
     "corresponsal": "UB3EDM",
     "imagen": "qsl/UA1ZQN_FC7615.webp"
+  },
+  {
+    "indicativo": "HP1DBK",
+    "codigo": "688F15",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:06",
+    "pais": "Panamá",
+    "tg": "7146",
+    "red": "ADN",
+    "corresponsal": "HP3HJG",
+    "imagen": "qsl/HP1DBK_688F15.webp"
   }
 ]
