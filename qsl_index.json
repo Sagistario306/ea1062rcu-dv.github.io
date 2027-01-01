@@ -58,5 +58,17 @@
     "red": "BM",
     "corresponsal": "6K5XHZ",
     "imagen": "qsl/HL5FKP_B4721F.webp"
+  },
+  {
+    "indicativo": "HL5FKP",
+    "codigo": "CB5E1F",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:59",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "6K5XHZ",
+    "imagen": "qsl/HL5FKP_CB5E1F.webp"
   }
 ]
