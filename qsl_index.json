@@ -1030,5 +1030,17 @@
     "red": "BM",
     "corresponsal": "ZL1FS",
     "imagen": "qsl/G1ZQC_1E0386.webp"
+  },
+  {
+    "indicativo": "HJ7SEB",
+    "codigo": "430738",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:55",
+    "pais": "Colombia",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EB4DDE",
+    "imagen": "qsl/HJ7SEB_430738.webp"
   }
 ]
