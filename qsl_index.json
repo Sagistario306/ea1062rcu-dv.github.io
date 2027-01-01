@@ -850,5 +850,17 @@
     "red": "BM",
     "corresponsal": "W1JOP",
     "imagen": "qsl/NN4H_007619.webp"
+  },
+  {
+    "indicativo": "TI4MVV",
+    "codigo": "1610B9",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Costa Rica",
+    "tg": "730",
+    "red": "BM",
+    "corresponsal": "CE3TKG",
+    "imagen": "qsl/TI4MVV_1610B9.webp"
   }
 ]
