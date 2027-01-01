@@ -730,5 +730,17 @@
     "red": "BM",
     "corresponsal": "KD3ECB",
     "imagen": "qsl/VK3XKU_EA8AFC.webp"
+  },
+  {
+    "indicativo": "VR2YEK",
+    "codigo": "8E4B27",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:27",
+    "pais": "Hong Kong",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA4LUA",
+    "imagen": "qsl/VR2YEK_8E4B27.webp"
   }
 ]
