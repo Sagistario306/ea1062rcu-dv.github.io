@@ -1546,5 +1546,17 @@
     "red": "BM",
     "corresponsal": "R6OHM",
     "imagen": "qsl/EW8RC_776856.webp"
+  },
+  {
+    "indicativo": "EW8RC",
+    "codigo": "1D04C4",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "06:52",
+    "pais": "Bielorrusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R6OHM",
+    "imagen": "qsl/EW8RC_1D04C4.webp"
   }
 ]
