@@ -2326,5 +2326,17 @@
     "red": "BM",
     "corresponsal": "LU1ETR",
     "imagen": "qsl/CX3JU_6901D7.webp"
+  },
+  {
+    "indicativo": "CX3JU",
+    "codigo": "4792E3",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "14:42",
+    "pais": "Uruguay",
+    "tg": "7487",
+    "red": "BM",
+    "corresponsal": "LU1ETR",
+    "imagen": "qsl/CX3JU_4792E3.webp"
   }
 ]
