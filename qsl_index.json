@@ -778,5 +778,17 @@
     "red": "BM",
     "corresponsal": "CT7APZ",
     "imagen": "qsl/CT1FUH_6F9ADA.webp"
+  },
+  {
+    "indicativo": "CT7APZ",
+    "codigo": "DE2A76",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "00:16",
+    "pais": "Portugal",
+    "tg": "268912",
+    "red": "BM",
+    "corresponsal": "CT1FUH",
+    "imagen": "qsl/CT7APZ_DE2A76.webp"
   }
 ]
