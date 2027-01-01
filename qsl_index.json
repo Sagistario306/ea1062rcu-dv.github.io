@@ -2458,5 +2458,17 @@
     "red": "BM",
     "corresponsal": "HF5TON",
     "imagen": "qsl/SP9OKQ_4A7C5C.webp"
+  },
+  {
+    "indicativo": "EI6HPB",
+    "codigo": "E491BA",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "17:36",
+    "pais": "Irlanda",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "N0OGS",
+    "imagen": "qsl/EI6HPB_E491BA.webp"
   }
 ]
