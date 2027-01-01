@@ -1798,5 +1798,17 @@
     "red": "BM",
     "corresponsal": "F4ALT",
     "imagen": "qsl/F4IMV_9D9195.webp"
+  },
+  {
+    "indicativo": "LX7DID",
+    "codigo": "FA7705",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "08:43",
+    "pais": "Luxemburgo",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ALT",
+    "imagen": "qsl/LX7DID_FA7705.webp"
   }
 ]
