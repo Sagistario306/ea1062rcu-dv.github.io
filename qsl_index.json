@@ -118,5 +118,17 @@
     "red": "BM",
     "corresponsal": "VU2JSM",
     "imagen": "qsl/VU2FFW_0EA9E1.webp"
+  },
+  {
+    "indicativo": "VU2JSM",
+    "codigo": "E00A09",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "01:00",
+    "pais": "India",
+    "tg": "4040454",
+    "red": "BM",
+    "corresponsal": "VU2FFW",
+    "imagen": "qsl/VU2JSM_E00A09.webp"
   }
 ]
