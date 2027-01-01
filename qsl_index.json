@@ -1018,5 +1018,17 @@
     "red": "BM",
     "corresponsal": "ZL1FS",
     "imagen": "qsl/G1ZQC_061043.webp"
+  },
+  {
+    "indicativo": "G1ZQC",
+    "codigo": "1E0386",
+    "modo": "mensual",
+    "fecha": "2026-12-31",
+    "hora_utc": "23:56",
+    "pais": "Reino Unido",
+    "tg": "95",
+    "red": "BM",
+    "corresponsal": "ZL1FS",
+    "imagen": "qsl/G1ZQC_1E0386.webp"
   }
 ]
