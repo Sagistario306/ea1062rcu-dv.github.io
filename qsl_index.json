@@ -4666,5 +4666,17 @@
     "red": "BM",
     "corresponsal": "ON4ASN",
     "imagen": "qsl/ON4AVV_11C305.webp"
+  },
+  {
+    "indicativo": "ON4AVV",
+    "codigo": "488A98",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:46",
+    "pais": "Bélgica",
+    "tg": "206",
+    "red": "BM",
+    "corresponsal": "ON4ASN",
+    "imagen": "qsl/ON4AVV_488A98.webp"
   }
 ]
