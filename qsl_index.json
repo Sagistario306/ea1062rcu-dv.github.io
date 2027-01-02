@@ -3502,5 +3502,17 @@
     "red": "BM",
     "corresponsal": "PY2YES",
     "imagen": "qsl/PY4PQ_AA650A.webp"
+  },
+  {
+    "indicativo": "2E0UKH",
+    "codigo": "EAEE49",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:49",
+    "pais": "Reino Unido",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KR4QGX",
+    "imagen": "qsl/2E0UKH_EAEE49.webp"
   }
 ]
