@@ -4774,5 +4774,17 @@
     "red": "ADN",
     "corresponsal": "HB3XFB",
     "imagen": "qsl/HB9TZS_D97BAF.webp"
+  },
+  {
+    "indicativo": "EA8ANS",
+    "codigo": "52E4D8",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:09",
+    "pais": "Canarias",
+    "tg": "734",
+    "red": "ADN",
+    "corresponsal": "YV4YY",
+    "imagen": "qsl/EA8ANS_52E4D8.webp"
   }
 ]
