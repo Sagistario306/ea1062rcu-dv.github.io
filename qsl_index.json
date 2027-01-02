@@ -3802,5 +3802,17 @@
     "red": "BM",
     "corresponsal": "HA8CU",
     "imagen": "qsl/HA8FP_F12B1C.webp"
+  },
+  {
+    "indicativo": "HA8FP",
+    "codigo": "506795",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "05:37",
+    "pais": "Hungría",
+    "tg": "216810",
+    "red": "BM",
+    "corresponsal": "HA8CU",
+    "imagen": "qsl/HA8FP_506795.webp"
   }
 ]
