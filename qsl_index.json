@@ -4702,5 +4702,17 @@
     "red": "BM",
     "corresponsal": "RZ7RCP",
     "imagen": "qsl/E73NMO_361D43.webp"
+  },
+  {
+    "indicativo": "HP1AAD",
+    "codigo": "FA1607",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "13:35",
+    "pais": "Panamá",
+    "tg": "7146",
+    "red": "ADN",
+    "corresponsal": "HP2JOD",
+    "imagen": "qsl/HP1AAD_FA1607.webp"
   }
 ]
