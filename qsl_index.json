@@ -3550,5 +3550,17 @@
     "red": "BM",
     "corresponsal": "2E0UKH",
     "imagen": "qsl/M3LUR_595852.webp"
+  },
+  {
+    "indicativo": "VU2OW",
+    "codigo": "20A388",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:57",
+    "pais": "India",
+    "tg": "4040454",
+    "red": "BM",
+    "corresponsal": "VU2VAU",
+    "imagen": "qsl/VU2OW_20A388.webp"
   }
 ]
