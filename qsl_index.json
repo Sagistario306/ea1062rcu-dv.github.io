@@ -3994,5 +3994,17 @@
     "red": "BM",
     "corresponsal": "DD4AD",
     "imagen": "qsl/DM6ME_9EE2D6.webp"
+  },
+  {
+    "indicativo": "DM6ME",
+    "codigo": "761C40",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:36",
+    "pais": "Alemania",
+    "tg": "26266",
+    "red": "BM",
+    "corresponsal": "DD4AD",
+    "imagen": "qsl/DM6ME_761C40.webp"
   }
 ]
