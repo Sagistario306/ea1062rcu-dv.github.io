@@ -2926,5 +2926,17 @@
     "red": "BM",
     "corresponsal": "IZ7FMP",
     "imagen": "qsl/IZ7UJZ_93C2FF.webp"
+  },
+  {
+    "indicativo": "IZ7UJZ",
+    "codigo": "0AA297",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:03",
+    "pais": "Italia",
+    "tg": "2227145",
+    "red": "BM",
+    "corresponsal": "IZ7FMP",
+    "imagen": "qsl/IZ7UJZ_0AA297.webp"
   }
 ]
