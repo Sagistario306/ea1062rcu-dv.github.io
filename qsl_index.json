@@ -4270,5 +4270,17 @@
     "red": "BM",
     "corresponsal": "PD0EJN",
     "imagen": "qsl/PD1HPB_B2F4EA.webp"
+  },
+  {
+    "indicativo": "JQ3AAL",
+    "codigo": "E303F8",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:46",
+    "pais": "Japón",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S59B",
+    "imagen": "qsl/JQ3AAL_E303F8.webp"
   }
 ]
