@@ -3670,5 +3670,17 @@
     "red": "BM",
     "corresponsal": "K0EHT",
     "imagen": "qsl/VK2HSW_5FA4A1.webp"
+  },
+  {
+    "indicativo": "EA7LAJ",
+    "codigo": "562B80",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "02:26",
+    "pais": "España",
+    "tg": "7229",
+    "red": "BM",
+    "corresponsal": "KD6TOW",
+    "imagen": "qsl/EA7LAJ_562B80.webp"
   }
 ]
