@@ -4162,5 +4162,17 @@
     "red": "BM",
     "corresponsal": "TA6RE",
     "imagen": "qsl/TA5DV_BF14E3.webp"
+  },
+  {
+    "indicativo": "TA5DV",
+    "codigo": "EADB90",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:25",
+    "pais": "Turquía",
+    "tg": "28642",
+    "red": "BM",
+    "corresponsal": "TA6RE",
+    "imagen": "qsl/TA5DV_EADB90.webp"
   }
 ]
