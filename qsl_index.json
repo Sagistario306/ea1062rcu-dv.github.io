@@ -3430,5 +3430,17 @@
     "red": "BM",
     "corresponsal": "XE1JC",
     "imagen": "qsl/XE1TTS_242704.webp"
+  },
+  {
+    "indicativo": "XE1JC",
+    "codigo": "080AE6",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:32",
+    "pais": "México",
+    "tg": "33415",
+    "red": "BM",
+    "corresponsal": "XE1TTS",
+    "imagen": "qsl/XE1JC_080AE6.webp"
   }
 ]
