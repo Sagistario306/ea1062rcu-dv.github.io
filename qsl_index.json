@@ -3286,5 +3286,17 @@
     "red": "ADN",
     "corresponsal": "IZ6JSR",
     "imagen": "qsl/IU6IBX_C1297E.webp"
+  },
+  {
+    "indicativo": "CD3GYJ",
+    "codigo": "6F0AEC",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:18",
+    "pais": "Chile",
+    "tg": "730911",
+    "red": "BM",
+    "corresponsal": "PY5ZPA",
+    "imagen": "qsl/CD3GYJ_6F0AEC.webp"
   }
 ]
