@@ -3442,5 +3442,17 @@
     "red": "BM",
     "corresponsal": "XE1TTS",
     "imagen": "qsl/XE1JC_080AE6.webp"
+  },
+  {
+    "indicativo": "XE1JC",
+    "codigo": "B6B6D9",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:32",
+    "pais": "México",
+    "tg": "33415",
+    "red": "BM",
+    "corresponsal": "XE1TTS",
+    "imagen": "qsl/XE1JC_B6B6D9.webp"
   }
 ]
