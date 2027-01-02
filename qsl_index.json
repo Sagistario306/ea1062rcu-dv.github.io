@@ -3466,5 +3466,17 @@
     "red": "BM",
     "corresponsal": "KC3UUK",
     "imagen": "qsl/VU3ITI_2006F1.webp"
+  },
+  {
+    "indicativo": "VU3ITI",
+    "codigo": "80413E",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:33",
+    "pais": "India",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC3UUK",
+    "imagen": "qsl/VU3ITI_80413E.webp"
   }
 ]
