@@ -3838,5 +3838,17 @@
     "red": "BM",
     "corresponsal": "HA8FP",
     "imagen": "qsl/HA8CU_C01BCF.webp"
+  },
+  {
+    "indicativo": "HS0ZRA",
+    "codigo": "E7B10A",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:14",
+    "pais": "Tailandia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4GRM",
+    "imagen": "qsl/HS0ZRA_E7B10A.webp"
   }
 ]
