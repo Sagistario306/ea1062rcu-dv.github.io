@@ -3646,5 +3646,17 @@
     "red": "BM",
     "corresponsal": "VE5AAS",
     "imagen": "qsl/VK3FTOM_6BC7B0.webp"
+  },
+  {
+    "indicativo": "VK2HSW",
+    "codigo": "F62194",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:36",
+    "pais": "Australia",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K0EHT",
+    "imagen": "qsl/VK2HSW_F62194.webp"
   }
 ]
