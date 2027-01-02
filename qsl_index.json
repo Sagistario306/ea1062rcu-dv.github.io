@@ -3742,5 +3742,17 @@
     "red": "BM",
     "corresponsal": "R6OHM",
     "imagen": "qsl/R4HKS_F25877.webp"
+  },
+  {
+    "indicativo": "ZL2CJ",
+    "codigo": "8C8FB5",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "04:49",
+    "pais": "Nueva Zelanda",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "ZS6IIX",
+    "imagen": "qsl/ZL2CJ_8C8FB5.webp"
   }
 ]
