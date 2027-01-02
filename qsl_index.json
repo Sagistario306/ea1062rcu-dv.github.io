@@ -4174,5 +4174,17 @@
     "red": "BM",
     "corresponsal": "TA6RE",
     "imagen": "qsl/TA5DV_EADB90.webp"
+  },
+  {
+    "indicativo": "F5JEC",
+    "codigo": "56490A",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:27",
+    "pais": "Francia",
+    "tg": "20878",
+    "red": "BM",
+    "corresponsal": "F5LU",
+    "imagen": "qsl/F5JEC_56490A.webp"
   }
 ]
