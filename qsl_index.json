@@ -3238,5 +3238,17 @@
     "red": "BM",
     "corresponsal": "IZ7UJZ",
     "imagen": "qsl/IZ7DOW_DE5EA7.webp"
+  },
+  {
+    "indicativo": "DS3AUR",
+    "codigo": "7BB2B9",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:08",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "DS4DVZ",
+    "imagen": "qsl/DS3AUR_7BB2B9.webp"
   }
 ]
