@@ -3598,5 +3598,17 @@
     "red": "BM",
     "corresponsal": "YU7RDS",
     "imagen": "qsl/YT3MN_47E25D.webp"
+  },
+  {
+    "indicativo": "DL2FI",
+    "codigo": "FD6392",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:00",
+    "pais": "Alemania",
+    "tg": "26452",
+    "red": "BM",
+    "corresponsal": "KB9SAL",
+    "imagen": "qsl/DL2FI_FD6392.webp"
   }
 ]
