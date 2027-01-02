@@ -3946,5 +3946,17 @@
     "red": "BM",
     "corresponsal": "KK4TXB",
     "imagen": "qsl/DG1SR_0163F6.webp"
+  },
+  {
+    "indicativo": "DG1SR",
+    "codigo": "177728",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:19",
+    "pais": "Alemania",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KK4TXB",
+    "imagen": "qsl/DG1SR_177728.webp"
   }
 ]
