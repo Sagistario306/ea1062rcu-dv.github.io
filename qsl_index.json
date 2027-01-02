@@ -4078,5 +4078,17 @@
     "red": "BM",
     "corresponsal": "UN3P",
     "imagen": "qsl/UN1EAK_492B57.webp"
+  },
+  {
+    "indicativo": "VR2JM",
+    "codigo": "405780",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:49",
+    "pais": "Hong Kong",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BV3UJ",
+    "imagen": "qsl/VR2JM_405780.webp"
   }
 ]
