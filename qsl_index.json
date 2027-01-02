@@ -2866,5 +2866,17 @@
     "red": "BM",
     "corresponsal": "N7EBJ",
     "imagen": "qsl/N5GB_BAC1F3.webp"
+  },
+  {
+    "indicativo": "BG6LWF",
+    "codigo": "4FE77F",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:43",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA7LAW",
+    "imagen": "qsl/BG6LWF_4FE77F.webp"
   }
 ]
