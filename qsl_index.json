@@ -3958,5 +3958,17 @@
     "red": "BM",
     "corresponsal": "KK4TXB",
     "imagen": "qsl/DG1SR_177728.webp"
+  },
+  {
+    "indicativo": "DD4AD",
+    "codigo": "7FCC8F",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:36",
+    "pais": "Alemania",
+    "tg": "26266",
+    "red": "BM",
+    "corresponsal": "DM6ME",
+    "imagen": "qsl/DD4AD_7FCC8F.webp"
   }
 ]
