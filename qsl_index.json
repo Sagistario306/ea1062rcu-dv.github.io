@@ -2650,5 +2650,17 @@
     "red": "BM",
     "corresponsal": "LU2CSG",
     "imagen": "qsl/LU7FEK_548D7E.webp"
+  },
+  {
+    "indicativo": "N4QYO",
+    "codigo": "E2C228",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:59",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC7FBN",
+    "imagen": "qsl/N4QYO_E2C228.webp"
   }
 ]
