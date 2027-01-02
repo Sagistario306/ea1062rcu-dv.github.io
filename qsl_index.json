@@ -4138,5 +4138,17 @@
     "red": "BM",
     "corresponsal": "TA5DV",
     "imagen": "qsl/TA6RE_D45F0A.webp"
+  },
+  {
+    "indicativo": "TA6RE",
+    "codigo": "062D12",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:25",
+    "pais": "Turquía",
+    "tg": "28642",
+    "red": "BM",
+    "corresponsal": "TA5DV",
+    "imagen": "qsl/TA6RE_062D12.webp"
   }
 ]
