@@ -2818,5 +2818,17 @@
     "red": "BM",
     "corresponsal": "K7MHM",
     "imagen": "qsl/N7EBJ_C72FF1.webp"
+  },
+  {
+    "indicativo": "K7MHM",
+    "codigo": "5BC7B3",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N7EBJ",
+    "imagen": "qsl/K7MHM_5BC7B3.webp"
   }
 ]
