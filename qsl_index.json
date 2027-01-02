@@ -2842,5 +2842,17 @@
     "red": "BM",
     "corresponsal": "N7EBJ",
     "imagen": "qsl/K7MHM_F8D560.webp"
+  },
+  {
+    "indicativo": "N5GB",
+    "codigo": "7F56A1",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N7EBJ",
+    "imagen": "qsl/N5GB_7F56A1.webp"
   }
 ]
