@@ -3190,5 +3190,17 @@
     "red": "BM",
     "corresponsal": "4X5FB",
     "imagen": "qsl/4X5BE_F7C693.webp"
+  },
+  {
+    "indicativo": "4X5FB",
+    "codigo": "37A4CE",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:48",
+    "pais": "Israel",
+    "tg": "42544",
+    "red": "BM",
+    "corresponsal": "4X5BE",
+    "imagen": "qsl/4X5FB_37A4CE.webp"
   }
 ]
