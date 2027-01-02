@@ -3262,5 +3262,17 @@
     "red": "BM",
     "corresponsal": "DS4DVZ",
     "imagen": "qsl/DS3AUR_93DD45.webp"
+  },
+  {
+    "indicativo": "IU6IBX",
+    "codigo": "DB627B",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "Italia",
+    "tg": "22261",
+    "red": "ADN",
+    "corresponsal": "IZ6JSR",
+    "imagen": "qsl/IU6IBX_DB627B.webp"
   }
 ]
