@@ -3610,5 +3610,17 @@
     "red": "BM",
     "corresponsal": "KB9SAL",
     "imagen": "qsl/DL2FI_FD6392.webp"
+  },
+  {
+    "indicativo": "DL2FI",
+    "codigo": "B5AE17",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:00",
+    "pais": "Alemania",
+    "tg": "26452",
+    "red": "BM",
+    "corresponsal": "KB9SAL",
+    "imagen": "qsl/DL2FI_B5AE17.webp"
   }
 ]
