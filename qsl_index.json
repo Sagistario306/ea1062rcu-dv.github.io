@@ -4690,5 +4690,17 @@
     "red": "BM",
     "corresponsal": "RZ7RCP",
     "imagen": "qsl/E73NMO_54775E.webp"
+  },
+  {
+    "indicativo": "E73NMO",
+    "codigo": "361D43",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:51",
+    "pais": "Bosnia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "RZ7RCP",
+    "imagen": "qsl/E73NMO_361D43.webp"
   }
 ]
