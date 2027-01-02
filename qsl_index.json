@@ -3922,5 +3922,17 @@
     "red": "BM",
     "corresponsal": "ZL1STAR",
     "imagen": "qsl/OE7ERJ_618F08.webp"
+  },
+  {
+    "indicativo": "OE7ERJ",
+    "codigo": "CFE9CE",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:17",
+    "pais": "Austria",
+    "tg": "23207",
+    "red": "BM",
+    "corresponsal": "ZL1STAR",
+    "imagen": "qsl/OE7ERJ_CFE9CE.webp"
   }
 ]
