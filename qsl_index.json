@@ -3694,5 +3694,17 @@
     "red": "BM",
     "corresponsal": "KD6TOW",
     "imagen": "qsl/EA7LAJ_89B579.webp"
+  },
+  {
+    "indicativo": "R6OHM",
+    "codigo": "65EDBE",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "03:52",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R4HKS",
+    "imagen": "qsl/R6OHM_65EDBE.webp"
   }
 ]
