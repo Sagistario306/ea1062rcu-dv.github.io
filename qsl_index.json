@@ -4426,5 +4426,17 @@
     "red": "BM",
     "corresponsal": "UT0UG",
     "imagen": "qsl/UR5VFB_AEA53E.webp"
+  },
+  {
+    "indicativo": "UR5VFB",
+    "codigo": "BFC981",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:01",
+    "pais": "Ucrania",
+    "tg": "255",
+    "red": "BM",
+    "corresponsal": "UT0UG",
+    "imagen": "qsl/UR5VFB_BFC981.webp"
   }
 ]
