@@ -3718,5 +3718,17 @@
     "red": "BM",
     "corresponsal": "R4HKS",
     "imagen": "qsl/R6OHM_1D2DAB.webp"
+  },
+  {
+    "indicativo": "R4HKS",
+    "codigo": "39C073",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "03:52",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R6OHM",
+    "imagen": "qsl/R4HKS_39C073.webp"
   }
 ]
