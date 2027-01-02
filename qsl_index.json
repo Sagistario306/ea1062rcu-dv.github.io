@@ -3106,5 +3106,17 @@
     "red": "BM",
     "corresponsal": "EA1EWV",
     "imagen": "qsl/EA4BJT_50B5C5.webp"
+  },
+  {
+    "indicativo": "EA1EWV",
+    "codigo": "F98679",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "España",
+    "tg": "21405",
+    "red": "BM",
+    "corresponsal": "EA4BJT",
+    "imagen": "qsl/EA1EWV_F98679.webp"
   }
 ]
