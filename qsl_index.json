@@ -3418,5 +3418,17 @@
     "red": "BM",
     "corresponsal": "XE1JC",
     "imagen": "qsl/XE1TTS_EC14BC.webp"
+  },
+  {
+    "indicativo": "XE1TTS",
+    "codigo": "242704",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:32",
+    "pais": "México",
+    "tg": "33415",
+    "red": "BM",
+    "corresponsal": "XE1JC",
+    "imagen": "qsl/XE1TTS_242704.webp"
   }
 ]
