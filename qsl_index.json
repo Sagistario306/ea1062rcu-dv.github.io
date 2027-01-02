@@ -3178,5 +3178,17 @@
     "red": "BM",
     "corresponsal": "4X5FB",
     "imagen": "qsl/4X5BE_B9FC9F.webp"
+  },
+  {
+    "indicativo": "4X5BE",
+    "codigo": "F7C693",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:48",
+    "pais": "Israel",
+    "tg": "42544",
+    "red": "BM",
+    "corresponsal": "4X5FB",
+    "imagen": "qsl/4X5BE_F7C693.webp"
   }
 ]
