@@ -3022,5 +3022,17 @@
     "red": "BM",
     "corresponsal": "FK8HM",
     "imagen": "qsl/TK4NV_89359F.webp"
+  },
+  {
+    "indicativo": "TK4NV",
+    "codigo": "5FBEE6",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:45",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "FK8HM",
+    "imagen": "qsl/TK4NV_5FBEE6.webp"
   }
 ]
