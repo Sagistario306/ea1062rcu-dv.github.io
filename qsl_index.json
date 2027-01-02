@@ -3814,5 +3814,17 @@
     "red": "BM",
     "corresponsal": "HA8CU",
     "imagen": "qsl/HA8FP_506795.webp"
+  },
+  {
+    "indicativo": "HA8CU",
+    "codigo": "9FB60E",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "05:37",
+    "pais": "Hungría",
+    "tg": "216810",
+    "red": "BM",
+    "corresponsal": "HA8FP",
+    "imagen": "qsl/HA8CU_9FB60E.webp"
   }
 ]
