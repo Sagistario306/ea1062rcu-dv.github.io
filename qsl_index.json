@@ -4654,5 +4654,17 @@
     "red": "BM",
     "corresponsal": "DB2OE",
     "imagen": "qsl/SA7GVH_7A824E.webp"
+  },
+  {
+    "indicativo": "ON4AVV",
+    "codigo": "11C305",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:46",
+    "pais": "Bélgica",
+    "tg": "206",
+    "red": "BM",
+    "corresponsal": "ON4ASN",
+    "imagen": "qsl/ON4AVV_11C305.webp"
   }
 ]
