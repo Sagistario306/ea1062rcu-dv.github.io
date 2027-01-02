@@ -4558,5 +4558,17 @@
     "red": "BM",
     "corresponsal": "SP7VCL",
     "imagen": "qsl/SH6RES_10D0F1.webp"
+  },
+  {
+    "indicativo": "JR1FVK",
+    "codigo": "889930",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:33",
+    "pais": "Japón",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "VU2ICC",
+    "imagen": "qsl/JR1FVK_889930.webp"
   }
 ]
