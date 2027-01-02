@@ -3046,5 +3046,17 @@
     "red": "BM",
     "corresponsal": "EA5IJO",
     "imagen": "qsl/EA5OY_6F6EE0.webp"
+  },
+  {
+    "indicativo": "EA5OY",
+    "codigo": "28F300",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "España",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EA5IJO",
+    "imagen": "qsl/EA5OY_28F300.webp"
   }
 ]
