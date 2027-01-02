@@ -4438,5 +4438,17 @@
     "red": "BM",
     "corresponsal": "UT0UG",
     "imagen": "qsl/UR5VFB_BFC981.webp"
+  },
+  {
+    "indicativo": "DW3MWA",
+    "codigo": "A4FBDA",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:02",
+    "pais": "Filipinas",
+    "tg": "21464",
+    "red": "BM",
+    "corresponsal": "EA1KBC",
+    "imagen": "qsl/DW3MWA_A4FBDA.webp"
   }
 ]
