@@ -3154,5 +3154,17 @@
     "red": "BM",
     "corresponsal": "VE2UMS",
     "imagen": "qsl/VE2LHA_12BC50.webp"
+  },
+  {
+    "indicativo": "VE2LHA",
+    "codigo": "C928B4",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:07",
+    "pais": "Canadá",
+    "tg": "302273",
+    "red": "BM",
+    "corresponsal": "VE2UMS",
+    "imagen": "qsl/VE2LHA_C928B4.webp"
   }
 ]
