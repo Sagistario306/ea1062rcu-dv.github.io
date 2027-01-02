@@ -4810,5 +4810,17 @@
     "red": "BM",
     "corresponsal": "TA7LB",
     "imagen": "qsl/OZ1UNL_C155B4.webp"
+  },
+  {
+    "indicativo": "OZ1UNL",
+    "codigo": "B19914",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:06",
+    "pais": "Dinamarca",
+    "tg": "286100",
+    "red": "BM",
+    "corresponsal": "TA7LB",
+    "imagen": "qsl/OZ1UNL_B19914.webp"
   }
 ]
