@@ -2878,5 +2878,17 @@
     "red": "BM",
     "corresponsal": "BA7LAW",
     "imagen": "qsl/BG6LWF_4FE77F.webp"
+  },
+  {
+    "indicativo": "BG6LWF",
+    "codigo": "A5CA13",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:43",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BA7LAW",
+    "imagen": "qsl/BG6LWF_A5CA13.webp"
   }
 ]
