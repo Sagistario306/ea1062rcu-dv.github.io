@@ -4378,5 +4378,17 @@
     "red": "BM",
     "corresponsal": "SP3VZM",
     "imagen": "qsl/M0RMT_570CBF.webp"
+  },
+  {
+    "indicativo": "M0RMT",
+    "codigo": "7470E6",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:54",
+    "pais": "Reino Unido",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SP3VZM",
+    "imagen": "qsl/M0RMT_7470E6.webp"
   }
 ]
