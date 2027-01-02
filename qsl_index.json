@@ -2794,5 +2794,17 @@
     "red": "BM",
     "corresponsal": "KC7FBN",
     "imagen": "qsl/N7EIS_48569C.webp"
+  },
+  {
+    "indicativo": "N7EBJ",
+    "codigo": "570BB8",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "K7MHM",
+    "imagen": "qsl/N7EBJ_570BB8.webp"
   }
 ]
