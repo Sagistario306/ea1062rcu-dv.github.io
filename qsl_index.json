@@ -4534,5 +4534,17 @@
     "red": "BM",
     "corresponsal": "EA8ANS",
     "imagen": "qsl/CX7CX_7F70FE.webp"
+  },
+  {
+    "indicativo": "SH6RES",
+    "codigo": "A39DC7",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "11:58",
+    "pais": "Suecia",
+    "tg": "26077",
+    "red": "BM",
+    "corresponsal": "SP7VCL",
+    "imagen": "qsl/SH6RES_A39DC7.webp"
   }
 ]
