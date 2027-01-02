@@ -3454,5 +3454,17 @@
     "red": "BM",
     "corresponsal": "XE1TTS",
     "imagen": "qsl/XE1JC_B6B6D9.webp"
+  },
+  {
+    "indicativo": "VU3ITI",
+    "codigo": "2006F1",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:33",
+    "pais": "India",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC3UUK",
+    "imagen": "qsl/VU3ITI_2006F1.webp"
   }
 ]
