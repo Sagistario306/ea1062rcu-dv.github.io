@@ -4042,5 +4042,17 @@
     "red": "BM",
     "corresponsal": "BV3UJ",
     "imagen": "qsl/BX7ADG_B69559.webp"
+  },
+  {
+    "indicativo": "BX7ADG",
+    "codigo": "E91D15",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:40",
+    "pais": "Taiwán",
+    "tg": "466987",
+    "red": "BM",
+    "corresponsal": "BV3UJ",
+    "imagen": "qsl/BX7ADG_E91D15.webp"
   }
 ]
