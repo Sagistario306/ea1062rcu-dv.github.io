@@ -3754,5 +3754,17 @@
     "red": "BM",
     "corresponsal": "ZS6IIX",
     "imagen": "qsl/ZL2CJ_8C8FB5.webp"
+  },
+  {
+    "indicativo": "ZL2CJ",
+    "codigo": "66957A",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "04:49",
+    "pais": "Nueva Zelanda",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "ZS6IIX",
+    "imagen": "qsl/ZL2CJ_66957A.webp"
   }
 ]
