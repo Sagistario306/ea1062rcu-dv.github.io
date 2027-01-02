@@ -3010,5 +3010,17 @@
     "red": "BM",
     "corresponsal": "TK4NV",
     "imagen": "qsl/FK8HM_934069.webp"
+  },
+  {
+    "indicativo": "TK4NV",
+    "codigo": "89359F",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:45",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "FK8HM",
+    "imagen": "qsl/TK4NV_89359F.webp"
   }
 ]
