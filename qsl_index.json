@@ -3526,5 +3526,17 @@
     "red": "BM",
     "corresponsal": "KR4QGX",
     "imagen": "qsl/2E0UKH_73089B.webp"
+  },
+  {
+    "indicativo": "M3LUR",
+    "codigo": "F15760",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:53",
+    "pais": "Reino Unido",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "2E0UKH",
+    "imagen": "qsl/M3LUR_F15760.webp"
   }
 ]
