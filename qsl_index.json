@@ -2602,5 +2602,17 @@
     "red": "BM",
     "corresponsal": "S56BFB",
     "imagen": "qsl/OE1CJG_4074FB.webp"
+  },
+  {
+    "indicativo": "LU2CSG",
+    "codigo": "9113D1",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:58",
+    "pais": "Argentina",
+    "tg": "7229",
+    "red": "BM",
+    "corresponsal": "LU7FEK",
+    "imagen": "qsl/LU2CSG_9113D1.webp"
   }
 ]
