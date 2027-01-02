@@ -2686,5 +2686,17 @@
     "red": "BM",
     "corresponsal": "N4QYO",
     "imagen": "qsl/KC7FBN_601E6C.webp"
+  },
+  {
+    "indicativo": "KC7FBN",
+    "codigo": "64F941",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:59",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "N4QYO",
+    "imagen": "qsl/KC7FBN_64F941.webp"
   }
 ]
