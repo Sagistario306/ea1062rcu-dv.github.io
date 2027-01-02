@@ -4582,5 +4582,17 @@
     "red": "BM",
     "corresponsal": "VU2ICC",
     "imagen": "qsl/JR1FVK_18F59E.webp"
+  },
+  {
+    "indicativo": "YY5COB",
+    "codigo": "BD031E",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:38",
+    "pais": "Venezuela",
+    "tg": "734",
+    "red": "BM",
+    "corresponsal": "YV5AMC",
+    "imagen": "qsl/YY5COB_BD031E.webp"
   }
 ]
