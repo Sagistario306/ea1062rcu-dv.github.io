@@ -4738,5 +4738,17 @@
     "red": "ADN",
     "corresponsal": "HB9TZS",
     "imagen": "qsl/HB3XFB_9F8BC6.webp"
+  },
+  {
+    "indicativo": "HB3XFB",
+    "codigo": "5C4A18",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "13:45",
+    "pais": "Suiza",
+    "tg": "22822",
+    "red": "ADN",
+    "corresponsal": "HB9TZS",
+    "imagen": "qsl/HB3XFB_5C4A18.webp"
   }
 ]
