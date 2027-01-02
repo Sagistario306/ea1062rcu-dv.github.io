@@ -2962,5 +2962,17 @@
     "red": "BM",
     "corresponsal": "IZ7UJZ",
     "imagen": "qsl/IZ7FMP_5E8007.webp"
+  },
+  {
+    "indicativo": "VE6NS",
+    "codigo": "9E7BC9",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:04",
+    "pais": "Canadá",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "AB8RG",
+    "imagen": "qsl/VE6NS_9E7BC9.webp"
   }
 ]
