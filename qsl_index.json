@@ -4318,5 +4318,17 @@
     "red": "BM",
     "corresponsal": "SP9VJ",
     "imagen": "qsl/SP3VZM_F04496.webp"
+  },
+  {
+    "indicativo": "OH8MXJ",
+    "codigo": "D4F9DE",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:49",
+    "pais": "Finlandia",
+    "tg": "244",
+    "red": "BM",
+    "corresponsal": "OH2LIR",
+    "imagen": "qsl/OH8MXJ_D4F9DE.webp"
   }
 ]
