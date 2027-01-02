@@ -2746,5 +2746,17 @@
     "red": "BM",
     "corresponsal": "HL2IPB",
     "imagen": "qsl/PD7RG_046659.webp"
+  },
+  {
+    "indicativo": "HL2IPB",
+    "codigo": "9FFE43",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:00",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "PD7RG",
+    "imagen": "qsl/HL2IPB_9FFE43.webp"
   }
 ]
