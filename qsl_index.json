@@ -2998,5 +2998,17 @@
     "red": "BM",
     "corresponsal": "TK4NV",
     "imagen": "qsl/FK8HM_697F4E.webp"
+  },
+  {
+    "indicativo": "FK8HM",
+    "codigo": "934069",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:45",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "TK4NV",
+    "imagen": "qsl/FK8HM_934069.webp"
   }
 ]
