@@ -4054,5 +4054,17 @@
     "red": "BM",
     "corresponsal": "BV3UJ",
     "imagen": "qsl/BX7ADG_E91D15.webp"
+  },
+  {
+    "indicativo": "UN1EAK",
+    "codigo": "C7A94D",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:44",
+    "pais": "Kazajistán",
+    "tg": "401",
+    "red": "BM",
+    "corresponsal": "UN3P",
+    "imagen": "qsl/UN1EAK_C7A94D.webp"
   }
 ]
