@@ -4018,5 +4018,17 @@
     "red": "ADN",
     "corresponsal": "LZ1ATM",
     "imagen": "qsl/LZ1BLG_01688F.webp"
+  },
+  {
+    "indicativo": "LZ1BLG",
+    "codigo": "A4DE28",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:39",
+    "pais": "Bulgaria",
+    "tg": "284",
+    "red": "ADN",
+    "corresponsal": "LZ1ATM",
+    "imagen": "qsl/LZ1BLG_A4DE28.webp"
   }
 ]
