@@ -3202,5 +3202,17 @@
     "red": "BM",
     "corresponsal": "4X5BE",
     "imagen": "qsl/4X5FB_37A4CE.webp"
+  },
+  {
+    "indicativo": "4X5FB",
+    "codigo": "DE6DCA",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:48",
+    "pais": "Israel",
+    "tg": "42544",
+    "red": "BM",
+    "corresponsal": "4X5BE",
+    "imagen": "qsl/4X5FB_DE6DCA.webp"
   }
 ]
