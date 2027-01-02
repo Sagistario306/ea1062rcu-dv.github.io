@@ -4390,5 +4390,17 @@
     "red": "BM",
     "corresponsal": "SP3VZM",
     "imagen": "qsl/M0RMT_7470E6.webp"
+  },
+  {
+    "indicativo": "UT0UG",
+    "codigo": "53AECB",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:00",
+    "pais": "Ucrania",
+    "tg": "255",
+    "red": "BM",
+    "corresponsal": "US1GJK",
+    "imagen": "qsl/UT0UG_53AECB.webp"
   }
 ]
