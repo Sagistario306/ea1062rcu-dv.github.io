@@ -4246,5 +4246,17 @@
     "red": "BM",
     "corresponsal": "IZ0PEA",
     "imagen": "qsl/SP7PWO_A0C546.webp"
+  },
+  {
+    "indicativo": "PD1HPB",
+    "codigo": "10F5CD",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:50",
+    "pais": "Países Bajos",
+    "tg": "204",
+    "red": "BM",
+    "corresponsal": "PD0EJN",
+    "imagen": "qsl/PD1HPB_10F5CD.webp"
   }
 ]
