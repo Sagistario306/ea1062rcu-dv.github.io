@@ -2662,5 +2662,17 @@
     "red": "BM",
     "corresponsal": "KC7FBN",
     "imagen": "qsl/N4QYO_E2C228.webp"
+  },
+  {
+    "indicativo": "N4QYO",
+    "codigo": "B30114",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:59",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC7FBN",
+    "imagen": "qsl/N4QYO_B30114.webp"
   }
 ]
