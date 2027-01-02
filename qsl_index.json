@@ -4198,5 +4198,17 @@
     "red": "BM",
     "corresponsal": "F5LU",
     "imagen": "qsl/F5JEC_AD33BF.webp"
+  },
+  {
+    "indicativo": "S52AS",
+    "codigo": "C0D388",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:42",
+    "pais": "Eslovenia",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S58GM",
+    "imagen": "qsl/S52AS_C0D388.webp"
   }
 ]
