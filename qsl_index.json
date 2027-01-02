@@ -4126,5 +4126,17 @@
     "red": "BM",
     "corresponsal": "VK3MJR",
     "imagen": "qsl/G0TXO_A3C7D7.webp"
+  },
+  {
+    "indicativo": "TA6RE",
+    "codigo": "D45F0A",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:25",
+    "pais": "Turquía",
+    "tg": "28642",
+    "red": "BM",
+    "corresponsal": "TA5DV",
+    "imagen": "qsl/TA6RE_D45F0A.webp"
   }
 ]
