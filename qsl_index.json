@@ -3730,5 +3730,17 @@
     "red": "BM",
     "corresponsal": "R6OHM",
     "imagen": "qsl/R4HKS_39C073.webp"
+  },
+  {
+    "indicativo": "R4HKS",
+    "codigo": "F25877",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "03:52",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R6OHM",
+    "imagen": "qsl/R4HKS_F25877.webp"
   }
 ]
