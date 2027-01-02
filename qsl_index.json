@@ -4522,5 +4522,17 @@
     "red": "BM",
     "corresponsal": "EA8ANS",
     "imagen": "qsl/CX7CX_9172D3.webp"
+  },
+  {
+    "indicativo": "CX7CX",
+    "codigo": "7F70FE",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "11:03",
+    "pais": "Uruguay",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EA8ANS",
+    "imagen": "qsl/CX7CX_7F70FE.webp"
   }
 ]
