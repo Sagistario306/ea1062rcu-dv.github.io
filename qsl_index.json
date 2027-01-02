@@ -3886,5 +3886,17 @@
     "red": "BM",
     "corresponsal": "HS0ZRA",
     "imagen": "qsl/F4GRM_8C6A70.webp"
+  },
+  {
+    "indicativo": "9W3AMM",
+    "codigo": "296A91",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:16",
+    "pais": "Malasia",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "IN3GID",
+    "imagen": "qsl/9W3AMM_296A91.webp"
   }
 ]
