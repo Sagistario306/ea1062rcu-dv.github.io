@@ -4606,5 +4606,17 @@
     "red": "BM",
     "corresponsal": "YV5AMC",
     "imagen": "qsl/YY5COB_EA02DC.webp"
+  },
+  {
+    "indicativo": "YV5AMC",
+    "codigo": "187D8D",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:38",
+    "pais": "Venezuela",
+    "tg": "734",
+    "red": "BM",
+    "corresponsal": "YY5COB",
+    "imagen": "qsl/YV5AMC_187D8D.webp"
   }
 ]
