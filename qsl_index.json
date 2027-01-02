@@ -4306,5 +4306,17 @@
     "red": "BM",
     "corresponsal": "SP9VJ",
     "imagen": "qsl/SP3VZM_40FF6E.webp"
+  },
+  {
+    "indicativo": "SP3VZM",
+    "codigo": "F04496",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:49",
+    "pais": "Polonia",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SP9VJ",
+    "imagen": "qsl/SP3VZM_F04496.webp"
   }
 ]
