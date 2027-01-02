@@ -4066,5 +4066,17 @@
     "red": "BM",
     "corresponsal": "UN3P",
     "imagen": "qsl/UN1EAK_C7A94D.webp"
+  },
+  {
+    "indicativo": "UN1EAK",
+    "codigo": "492B57",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:44",
+    "pais": "Kazajistán",
+    "tg": "401",
+    "red": "BM",
+    "corresponsal": "UN3P",
+    "imagen": "qsl/UN1EAK_492B57.webp"
   }
 ]
