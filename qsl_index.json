@@ -2902,5 +2902,17 @@
     "red": "BM",
     "corresponsal": "BG6LWF",
     "imagen": "qsl/BA7LAW_678077.webp"
+  },
+  {
+    "indicativo": "BA7LAW",
+    "codigo": "F34F90",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:43",
+    "pais": "China",
+    "tg": "46001",
+    "red": "BM",
+    "corresponsal": "BG6LWF",
+    "imagen": "qsl/BA7LAW_F34F90.webp"
   }
 ]
