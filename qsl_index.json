@@ -3898,5 +3898,17 @@
     "red": "BM",
     "corresponsal": "IN3GID",
     "imagen": "qsl/9W3AMM_296A91.webp"
+  },
+  {
+    "indicativo": "9W3AMM",
+    "codigo": "877237",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:16",
+    "pais": "Malasia",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "IN3GID",
+    "imagen": "qsl/9W3AMM_877237.webp"
   }
 ]
