@@ -4546,5 +4546,17 @@
     "red": "BM",
     "corresponsal": "SP7VCL",
     "imagen": "qsl/SH6RES_A39DC7.webp"
+  },
+  {
+    "indicativo": "SH6RES",
+    "codigo": "10D0F1",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "11:58",
+    "pais": "Suecia",
+    "tg": "26077",
+    "red": "BM",
+    "corresponsal": "SP7VCL",
+    "imagen": "qsl/SH6RES_10D0F1.webp"
   }
 ]
