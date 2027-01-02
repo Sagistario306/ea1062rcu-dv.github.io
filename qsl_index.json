@@ -4714,5 +4714,17 @@
     "red": "ADN",
     "corresponsal": "HP2JOD",
     "imagen": "qsl/HP1AAD_FA1607.webp"
+  },
+  {
+    "indicativo": "HP1AAD",
+    "codigo": "134250",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "13:35",
+    "pais": "Panamá",
+    "tg": "7146",
+    "red": "ADN",
+    "corresponsal": "HP2JOD",
+    "imagen": "qsl/HP1AAD_134250.webp"
   }
 ]
