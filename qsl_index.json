@@ -4210,5 +4210,17 @@
     "red": "BM",
     "corresponsal": "S58GM",
     "imagen": "qsl/S52AS_C0D388.webp"
+  },
+  {
+    "indicativo": "S52AS",
+    "codigo": "08EE80",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:42",
+    "pais": "Eslovenia",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S58GM",
+    "imagen": "qsl/S52AS_08EE80.webp"
   }
 ]
