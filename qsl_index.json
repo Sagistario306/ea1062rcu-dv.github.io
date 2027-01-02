@@ -2854,5 +2854,17 @@
     "red": "BM",
     "corresponsal": "N7EBJ",
     "imagen": "qsl/N5GB_7F56A1.webp"
+  },
+  {
+    "indicativo": "N5GB",
+    "codigo": "BAC1F3",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N7EBJ",
+    "imagen": "qsl/N5GB_BAC1F3.webp"
   }
 ]
