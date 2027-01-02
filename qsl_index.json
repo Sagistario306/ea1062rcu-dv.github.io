@@ -3250,5 +3250,17 @@
     "red": "BM",
     "corresponsal": "DS4DVZ",
     "imagen": "qsl/DS3AUR_7BB2B9.webp"
+  },
+  {
+    "indicativo": "DS3AUR",
+    "codigo": "93DD45",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:08",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "DS4DVZ",
+    "imagen": "qsl/DS3AUR_93DD45.webp"
   }
 ]
