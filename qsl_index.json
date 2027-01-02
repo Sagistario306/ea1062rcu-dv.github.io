@@ -3370,5 +3370,17 @@
     "red": "BM",
     "corresponsal": "K9KDF",
     "imagen": "qsl/YB3BRB_03A276.webp"
+  },
+  {
+    "indicativo": "YB3BRB",
+    "codigo": "398361",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:20",
+    "pais": "Indonesia",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K9KDF",
+    "imagen": "qsl/YB3BRB_398361.webp"
   }
 ]
