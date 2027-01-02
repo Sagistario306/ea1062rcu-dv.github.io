@@ -4450,5 +4450,17 @@
     "red": "BM",
     "corresponsal": "EA1KBC",
     "imagen": "qsl/DW3MWA_A4FBDA.webp"
+  },
+  {
+    "indicativo": "DW3MWA",
+    "codigo": "53F662",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:02",
+    "pais": "Filipinas",
+    "tg": "21464",
+    "red": "BM",
+    "corresponsal": "EA1KBC",
+    "imagen": "qsl/DW3MWA_53F662.webp"
   }
 ]
