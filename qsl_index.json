@@ -4234,5 +4234,17 @@
     "red": "BM",
     "corresponsal": "IZ0PEA",
     "imagen": "qsl/SP7PWO_43AB0B.webp"
+  },
+  {
+    "indicativo": "SP7PWO",
+    "codigo": "A0C546",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:44",
+    "pais": "Polonia",
+    "tg": "222279",
+    "red": "BM",
+    "corresponsal": "IZ0PEA",
+    "imagen": "qsl/SP7PWO_A0C546.webp"
   }
 ]
