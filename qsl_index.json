@@ -4222,5 +4222,17 @@
     "red": "BM",
     "corresponsal": "S58GM",
     "imagen": "qsl/S52AS_08EE80.webp"
+  },
+  {
+    "indicativo": "SP7PWO",
+    "codigo": "43AB0B",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:44",
+    "pais": "Polonia",
+    "tg": "222279",
+    "red": "BM",
+    "corresponsal": "IZ0PEA",
+    "imagen": "qsl/SP7PWO_43AB0B.webp"
   }
 ]
