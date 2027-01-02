@@ -3298,5 +3298,17 @@
     "red": "BM",
     "corresponsal": "PY5ZPA",
     "imagen": "qsl/CD3GYJ_6F0AEC.webp"
+  },
+  {
+    "indicativo": "CD3GYJ",
+    "codigo": "443CE9",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:18",
+    "pais": "Chile",
+    "tg": "730911",
+    "red": "BM",
+    "corresponsal": "PY5ZPA",
+    "imagen": "qsl/CD3GYJ_443CE9.webp"
   }
 ]
