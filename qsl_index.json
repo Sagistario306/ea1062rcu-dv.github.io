@@ -3658,5 +3658,17 @@
     "red": "BM",
     "corresponsal": "K0EHT",
     "imagen": "qsl/VK2HSW_F62194.webp"
+  },
+  {
+    "indicativo": "VK2HSW",
+    "codigo": "5FA4A1",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:36",
+    "pais": "Australia",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K0EHT",
+    "imagen": "qsl/VK2HSW_5FA4A1.webp"
   }
 ]
