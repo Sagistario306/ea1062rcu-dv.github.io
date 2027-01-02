@@ -4342,5 +4342,17 @@
     "red": "BM",
     "corresponsal": "OH2LIR",
     "imagen": "qsl/OH8MXJ_232A0E.webp"
+  },
+  {
+    "indicativo": "OH2LIR",
+    "codigo": "994A7D",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:49",
+    "pais": "Finlandia",
+    "tg": "244",
+    "red": "BM",
+    "corresponsal": "OH8MXJ",
+    "imagen": "qsl/OH2LIR_994A7D.webp"
   }
 ]
