@@ -2782,5 +2782,17 @@
     "red": "BM",
     "corresponsal": "KC7FBN",
     "imagen": "qsl/N7EIS_2A7EBD.webp"
+  },
+  {
+    "indicativo": "N7EIS",
+    "codigo": "48569C",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC7FBN",
+    "imagen": "qsl/N7EIS_48569C.webp"
   }
 ]
