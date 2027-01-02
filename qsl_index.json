@@ -3934,5 +3934,17 @@
     "red": "BM",
     "corresponsal": "ZL1STAR",
     "imagen": "qsl/OE7ERJ_CFE9CE.webp"
+  },
+  {
+    "indicativo": "DG1SR",
+    "codigo": "0163F6",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:19",
+    "pais": "Alemania",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "KK4TXB",
+    "imagen": "qsl/DG1SR_0163F6.webp"
   }
 ]
