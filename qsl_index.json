@@ -2698,5 +2698,17 @@
     "red": "BM",
     "corresponsal": "N4QYO",
     "imagen": "qsl/KC7FBN_64F941.webp"
+  },
+  {
+    "indicativo": "CR7BYM",
+    "codigo": "311B5B",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:00",
+    "pais": "Portugal",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PY6OX",
+    "imagen": "qsl/CR7BYM_311B5B.webp"
   }
 ]
