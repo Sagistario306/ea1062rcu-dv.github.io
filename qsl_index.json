@@ -3490,5 +3490,17 @@
     "red": "BM",
     "corresponsal": "PY2YES",
     "imagen": "qsl/PY4PQ_0251A8.webp"
+  },
+  {
+    "indicativo": "PY4PQ",
+    "codigo": "AA650A",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:36",
+    "pais": "Brasil",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PY2YES",
+    "imagen": "qsl/PY4PQ_AA650A.webp"
   }
 ]
