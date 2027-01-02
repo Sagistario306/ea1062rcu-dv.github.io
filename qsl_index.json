@@ -4294,5 +4294,17 @@
     "red": "BM",
     "corresponsal": "S59B",
     "imagen": "qsl/JQ3AAL_0A7990.webp"
+  },
+  {
+    "indicativo": "SP3VZM",
+    "codigo": "40FF6E",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:49",
+    "pais": "Polonia",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SP9VJ",
+    "imagen": "qsl/SP3VZM_40FF6E.webp"
   }
 ]
