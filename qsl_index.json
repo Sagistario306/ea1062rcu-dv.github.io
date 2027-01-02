@@ -4282,5 +4282,17 @@
     "red": "BM",
     "corresponsal": "S59B",
     "imagen": "qsl/JQ3AAL_E303F8.webp"
+  },
+  {
+    "indicativo": "JQ3AAL",
+    "codigo": "0A7990",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:46",
+    "pais": "Japón",
+    "tg": "293",
+    "red": "BM",
+    "corresponsal": "S59B",
+    "imagen": "qsl/JQ3AAL_0A7990.webp"
   }
 ]
