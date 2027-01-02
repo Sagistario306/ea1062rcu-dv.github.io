@@ -3358,5 +3358,17 @@
     "red": "BM",
     "corresponsal": "CD3GYJ",
     "imagen": "qsl/CD3AMJ_CB2573.webp"
+  },
+  {
+    "indicativo": "YB3BRB",
+    "codigo": "03A276",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:20",
+    "pais": "Indonesia",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "K9KDF",
+    "imagen": "qsl/YB3BRB_03A276.webp"
   }
 ]
