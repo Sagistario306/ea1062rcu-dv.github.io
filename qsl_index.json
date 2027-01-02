@@ -4486,5 +4486,17 @@
     "red": "BM",
     "corresponsal": "SQ2WKJ",
     "imagen": "qsl/LB4JJ_8FD29A.webp"
+  },
+  {
+    "indicativo": "ON2SLC",
+    "codigo": "B35914",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "10:04",
+    "pais": "Bélgica",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ANU",
+    "imagen": "qsl/ON2SLC_B35914.webp"
   }
 ]
