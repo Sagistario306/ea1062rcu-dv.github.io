@@ -4822,5 +4822,17 @@
     "red": "BM",
     "corresponsal": "TA7LB",
     "imagen": "qsl/OZ1UNL_B19914.webp"
+  },
+  {
+    "indicativo": "9A4ID",
+    "codigo": "04F8DA",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:42",
+    "pais": "Croacia",
+    "tg": "21888",
+    "red": "BM",
+    "corresponsal": "E75HZ",
+    "imagen": "qsl/9A4ID_04F8DA.webp"
   }
 ]
