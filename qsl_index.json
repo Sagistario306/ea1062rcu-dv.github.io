@@ -3850,5 +3850,17 @@
     "red": "BM",
     "corresponsal": "F4GRM",
     "imagen": "qsl/HS0ZRA_E7B10A.webp"
+  },
+  {
+    "indicativo": "HS0ZRA",
+    "codigo": "2FA9B8",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:14",
+    "pais": "Tailandia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4GRM",
+    "imagen": "qsl/HS0ZRA_2FA9B8.webp"
   }
 ]
