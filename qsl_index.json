@@ -3982,5 +3982,17 @@
     "red": "BM",
     "corresponsal": "DM6ME",
     "imagen": "qsl/DD4AD_352CF4.webp"
+  },
+  {
+    "indicativo": "DM6ME",
+    "codigo": "9EE2D6",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:36",
+    "pais": "Alemania",
+    "tg": "26266",
+    "red": "BM",
+    "corresponsal": "DD4AD",
+    "imagen": "qsl/DM6ME_9EE2D6.webp"
   }
 ]
