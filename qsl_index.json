@@ -4630,5 +4630,17 @@
     "red": "BM",
     "corresponsal": "YY5COB",
     "imagen": "qsl/YV5AMC_C6C2C0.webp"
+  },
+  {
+    "indicativo": "SA7GVH",
+    "codigo": "76D1EB",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:28",
+    "pais": "Suecia",
+    "tg": "8",
+    "red": "BM",
+    "corresponsal": "DB2OE",
+    "imagen": "qsl/SA7GVH_76D1EB.webp"
   }
 ]
