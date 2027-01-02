@@ -4474,5 +4474,17 @@
     "red": "BM",
     "corresponsal": "SQ2WKJ",
     "imagen": "qsl/LB4JJ_D3DAA0.webp"
+  },
+  {
+    "indicativo": "LB4JJ",
+    "codigo": "8FD29A",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:19",
+    "pais": "Noruega",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SQ2WKJ",
+    "imagen": "qsl/LB4JJ_8FD29A.webp"
   }
 ]
