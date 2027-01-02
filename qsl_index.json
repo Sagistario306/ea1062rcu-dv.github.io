@@ -2734,5 +2734,17 @@
     "red": "BM",
     "corresponsal": "HL2IPB",
     "imagen": "qsl/PD7RG_7AE947.webp"
+  },
+  {
+    "indicativo": "PD7RG",
+    "codigo": "046659",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:00",
+    "pais": "Países Bajos",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "HL2IPB",
+    "imagen": "qsl/PD7RG_046659.webp"
   }
 ]
