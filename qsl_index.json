@@ -3226,5 +3226,17 @@
     "red": "BM",
     "corresponsal": "IZ7UJZ",
     "imagen": "qsl/IZ7DOW_869856.webp"
+  },
+  {
+    "indicativo": "IZ7DOW",
+    "codigo": "DE5EA7",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "Italia",
+    "tg": "2227145",
+    "red": "BM",
+    "corresponsal": "IZ7UJZ",
+    "imagen": "qsl/IZ7DOW_DE5EA7.webp"
   }
 ]
