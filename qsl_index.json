@@ -3094,5 +3094,17 @@
     "red": "BM",
     "corresponsal": "EA1EWV",
     "imagen": "qsl/EA4BJT_92CAAC.webp"
+  },
+  {
+    "indicativo": "EA4BJT",
+    "codigo": "50B5C5",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "España",
+    "tg": "21405",
+    "red": "BM",
+    "corresponsal": "EA1EWV",
+    "imagen": "qsl/EA4BJT_50B5C5.webp"
   }
 ]
