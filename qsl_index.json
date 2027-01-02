@@ -3334,5 +3334,17 @@
     "red": "BM",
     "corresponsal": "CD3GYJ",
     "imagen": "qsl/PY5ZPA_D27F90.webp"
+  },
+  {
+    "indicativo": "CD3AMJ",
+    "codigo": "39FF33",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:20",
+    "pais": "Chile",
+    "tg": "730911",
+    "red": "BM",
+    "corresponsal": "CD3GYJ",
+    "imagen": "qsl/CD3AMJ_39FF33.webp"
   }
 ]
