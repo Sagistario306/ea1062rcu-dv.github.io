@@ -2614,5 +2614,17 @@
     "red": "BM",
     "corresponsal": "LU7FEK",
     "imagen": "qsl/LU2CSG_9113D1.webp"
+  },
+  {
+    "indicativo": "LU2CSG",
+    "codigo": "EA72F5",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:58",
+    "pais": "Argentina",
+    "tg": "7229",
+    "red": "BM",
+    "corresponsal": "LU7FEK",
+    "imagen": "qsl/LU2CSG_EA72F5.webp"
   }
 ]
