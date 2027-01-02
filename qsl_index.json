@@ -4726,5 +4726,17 @@
     "red": "ADN",
     "corresponsal": "HP2JOD",
     "imagen": "qsl/HP1AAD_134250.webp"
+  },
+  {
+    "indicativo": "HB3XFB",
+    "codigo": "9F8BC6",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "13:45",
+    "pais": "Suiza",
+    "tg": "22822",
+    "red": "ADN",
+    "corresponsal": "HB9TZS",
+    "imagen": "qsl/HB3XFB_9F8BC6.webp"
   }
 ]
