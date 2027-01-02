@@ -4798,5 +4798,17 @@
     "red": "ADN",
     "corresponsal": "YV4YY",
     "imagen": "qsl/EA8ANS_A85FAD.webp"
+  },
+  {
+    "indicativo": "OZ1UNL",
+    "codigo": "C155B4",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:06",
+    "pais": "Dinamarca",
+    "tg": "286100",
+    "red": "BM",
+    "corresponsal": "TA7LB",
+    "imagen": "qsl/OZ1UNL_C155B4.webp"
   }
 ]
