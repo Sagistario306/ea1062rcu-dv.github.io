@@ -3562,5 +3562,17 @@
     "red": "BM",
     "corresponsal": "VU2VAU",
     "imagen": "qsl/VU2OW_20A388.webp"
+  },
+  {
+    "indicativo": "VU2OW",
+    "codigo": "B1E0FC",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:57",
+    "pais": "India",
+    "tg": "4040454",
+    "red": "BM",
+    "corresponsal": "VU2VAU",
+    "imagen": "qsl/VU2OW_B1E0FC.webp"
   }
 ]
