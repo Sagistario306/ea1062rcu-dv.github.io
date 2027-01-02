@@ -2722,5 +2722,17 @@
     "red": "BM",
     "corresponsal": "PY6OX",
     "imagen": "qsl/CR7BYM_A3BE49.webp"
+  },
+  {
+    "indicativo": "PD7RG",
+    "codigo": "7AE947",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:00",
+    "pais": "Países Bajos",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "HL2IPB",
+    "imagen": "qsl/PD7RG_7AE947.webp"
   }
 ]
