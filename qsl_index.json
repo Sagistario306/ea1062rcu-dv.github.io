@@ -3382,5 +3382,17 @@
     "red": "BM",
     "corresponsal": "K9KDF",
     "imagen": "qsl/YB3BRB_398361.webp"
+  },
+  {
+    "indicativo": "PY2YES",
+    "codigo": "5C6E4C",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:31",
+    "pais": "Brasil",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PY6OX",
+    "imagen": "qsl/PY2YES_5C6E4C.webp"
   }
 ]
