@@ -3682,5 +3682,17 @@
     "red": "BM",
     "corresponsal": "KD6TOW",
     "imagen": "qsl/EA7LAJ_562B80.webp"
+  },
+  {
+    "indicativo": "EA7LAJ",
+    "codigo": "89B579",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "02:26",
+    "pais": "España",
+    "tg": "7229",
+    "red": "BM",
+    "corresponsal": "KD6TOW",
+    "imagen": "qsl/EA7LAJ_89B579.webp"
   }
 ]
