@@ -4462,5 +4462,17 @@
     "red": "BM",
     "corresponsal": "EA1KBC",
     "imagen": "qsl/DW3MWA_53F662.webp"
+  },
+  {
+    "indicativo": "LB4JJ",
+    "codigo": "D3DAA0",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:19",
+    "pais": "Noruega",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SQ2WKJ",
+    "imagen": "qsl/LB4JJ_D3DAA0.webp"
   }
 ]
