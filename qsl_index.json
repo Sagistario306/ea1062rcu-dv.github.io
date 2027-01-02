@@ -3514,5 +3514,17 @@
     "red": "BM",
     "corresponsal": "KR4QGX",
     "imagen": "qsl/2E0UKH_EAEE49.webp"
+  },
+  {
+    "indicativo": "2E0UKH",
+    "codigo": "73089B",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:49",
+    "pais": "Reino Unido",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KR4QGX",
+    "imagen": "qsl/2E0UKH_73089B.webp"
   }
 ]
