@@ -4642,5 +4642,17 @@
     "red": "BM",
     "corresponsal": "DB2OE",
     "imagen": "qsl/SA7GVH_76D1EB.webp"
+  },
+  {
+    "indicativo": "SA7GVH",
+    "codigo": "7A824E",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:28",
+    "pais": "Suecia",
+    "tg": "8",
+    "red": "BM",
+    "corresponsal": "DB2OE",
+    "imagen": "qsl/SA7GVH_7A824E.webp"
   }
 ]
