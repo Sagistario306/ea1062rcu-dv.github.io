@@ -3622,5 +3622,17 @@
     "red": "BM",
     "corresponsal": "KB9SAL",
     "imagen": "qsl/DL2FI_B5AE17.webp"
+  },
+  {
+    "indicativo": "VK3FTOM",
+    "codigo": "DEE63A",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:02",
+    "pais": "Australia",
+    "tg": "30252",
+    "red": "BM",
+    "corresponsal": "VE5AAS",
+    "imagen": "qsl/VK3FTOM_DEE63A.webp"
   }
 ]
