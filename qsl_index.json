@@ -3766,5 +3766,17 @@
     "red": "BM",
     "corresponsal": "ZS6IIX",
     "imagen": "qsl/ZL2CJ_66957A.webp"
+  },
+  {
+    "indicativo": "ZS6IIX",
+    "codigo": "D38B00",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "04:49",
+    "pais": "Sudáfrica",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "ZL2CJ",
+    "imagen": "qsl/ZS6IIX_D38B00.webp"
   }
 ]
