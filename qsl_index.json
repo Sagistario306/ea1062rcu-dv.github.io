@@ -4006,5 +4006,17 @@
     "red": "BM",
     "corresponsal": "DD4AD",
     "imagen": "qsl/DM6ME_761C40.webp"
+  },
+  {
+    "indicativo": "LZ1BLG",
+    "codigo": "01688F",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:39",
+    "pais": "Bulgaria",
+    "tg": "284",
+    "red": "ADN",
+    "corresponsal": "LZ1ATM",
+    "imagen": "qsl/LZ1BLG_01688F.webp"
   }
 ]
