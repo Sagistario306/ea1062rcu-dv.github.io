@@ -3322,5 +3322,17 @@
     "red": "BM",
     "corresponsal": "CD3GYJ",
     "imagen": "qsl/PY5ZPA_B56693.webp"
+  },
+  {
+    "indicativo": "PY5ZPA",
+    "codigo": "D27F90",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:18",
+    "pais": "Brasil",
+    "tg": "730911",
+    "red": "BM",
+    "corresponsal": "CD3GYJ",
+    "imagen": "qsl/PY5ZPA_D27F90.webp"
   }
 ]
