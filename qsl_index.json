@@ -4510,5 +4510,17 @@
     "red": "BM",
     "corresponsal": "F4ANU",
     "imagen": "qsl/ON2SLC_A3D213.webp"
+  },
+  {
+    "indicativo": "CX7CX",
+    "codigo": "9172D3",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "11:03",
+    "pais": "Uruguay",
+    "tg": "214",
+    "red": "BM",
+    "corresponsal": "EA8ANS",
+    "imagen": "qsl/CX7CX_9172D3.webp"
   }
 ]
