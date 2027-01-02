@@ -2674,5 +2674,17 @@
     "red": "BM",
     "corresponsal": "KC7FBN",
     "imagen": "qsl/N4QYO_B30114.webp"
+  },
+  {
+    "indicativo": "KC7FBN",
+    "codigo": "601E6C",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:59",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "N4QYO",
+    "imagen": "qsl/KC7FBN_601E6C.webp"
   }
 ]
