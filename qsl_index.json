@@ -3274,5 +3274,17 @@
     "red": "ADN",
     "corresponsal": "IZ6JSR",
     "imagen": "qsl/IU6IBX_DB627B.webp"
+  },
+  {
+    "indicativo": "IU6IBX",
+    "codigo": "C1297E",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:06",
+    "pais": "Italia",
+    "tg": "22261",
+    "red": "ADN",
+    "corresponsal": "IZ6JSR",
+    "imagen": "qsl/IU6IBX_C1297E.webp"
   }
 ]
