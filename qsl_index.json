@@ -4570,5 +4570,17 @@
     "red": "BM",
     "corresponsal": "VU2ICC",
     "imagen": "qsl/JR1FVK_889930.webp"
+  },
+  {
+    "indicativo": "JR1FVK",
+    "codigo": "18F59E",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:33",
+    "pais": "Japón",
+    "tg": "440",
+    "red": "BM",
+    "corresponsal": "VU2ICC",
+    "imagen": "qsl/JR1FVK_18F59E.webp"
   }
 ]
