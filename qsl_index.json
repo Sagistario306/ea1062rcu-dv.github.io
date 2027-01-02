@@ -4090,5 +4090,17 @@
     "red": "BM",
     "corresponsal": "BV3UJ",
     "imagen": "qsl/VR2JM_405780.webp"
+  },
+  {
+    "indicativo": "VR2JM",
+    "codigo": "F94352",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:49",
+    "pais": "Hong Kong",
+    "tg": "45401",
+    "red": "BM",
+    "corresponsal": "BV3UJ",
+    "imagen": "qsl/VR2JM_F94352.webp"
   }
 ]
