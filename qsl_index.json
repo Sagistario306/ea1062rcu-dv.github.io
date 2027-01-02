@@ -2974,5 +2974,17 @@
     "red": "BM",
     "corresponsal": "AB8RG",
     "imagen": "qsl/VE6NS_9E7BC9.webp"
+  },
+  {
+    "indicativo": "VE6NS",
+    "codigo": "4F7E22",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:04",
+    "pais": "Canadá",
+    "tg": "313136",
+    "red": "BM",
+    "corresponsal": "AB8RG",
+    "imagen": "qsl/VE6NS_4F7E22.webp"
   }
 ]
