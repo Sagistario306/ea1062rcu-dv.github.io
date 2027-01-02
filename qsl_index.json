@@ -3586,5 +3586,17 @@
     "red": "BM",
     "corresponsal": "YU7RDS",
     "imagen": "qsl/YT3MN_D83BE7.webp"
+  },
+  {
+    "indicativo": "YT3MN",
+    "codigo": "47E25D",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:00",
+    "pais": "Serbia",
+    "tg": "220008",
+    "red": "BM",
+    "corresponsal": "YU7RDS",
+    "imagen": "qsl/YT3MN_47E25D.webp"
   }
 ]
