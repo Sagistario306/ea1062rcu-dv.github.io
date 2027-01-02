@@ -4594,5 +4594,17 @@
     "red": "BM",
     "corresponsal": "YV5AMC",
     "imagen": "qsl/YY5COB_BD031E.webp"
+  },
+  {
+    "indicativo": "YY5COB",
+    "codigo": "EA02DC",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:38",
+    "pais": "Venezuela",
+    "tg": "734",
+    "red": "BM",
+    "corresponsal": "YV5AMC",
+    "imagen": "qsl/YY5COB_EA02DC.webp"
   }
 ]
