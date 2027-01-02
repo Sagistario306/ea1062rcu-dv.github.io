@@ -2830,5 +2830,17 @@
     "red": "BM",
     "corresponsal": "N7EBJ",
     "imagen": "qsl/K7MHM_5BC7B3.webp"
+  },
+  {
+    "indicativo": "K7MHM",
+    "codigo": "F8D560",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "N7EBJ",
+    "imagen": "qsl/K7MHM_F8D560.webp"
   }
 ]
