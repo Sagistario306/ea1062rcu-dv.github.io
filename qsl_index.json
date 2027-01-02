@@ -3910,5 +3910,17 @@
     "red": "BM",
     "corresponsal": "IN3GID",
     "imagen": "qsl/9W3AMM_877237.webp"
+  },
+  {
+    "indicativo": "OE7ERJ",
+    "codigo": "618F08",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:17",
+    "pais": "Austria",
+    "tg": "23207",
+    "red": "BM",
+    "corresponsal": "ZL1STAR",
+    "imagen": "qsl/OE7ERJ_618F08.webp"
   }
 ]
