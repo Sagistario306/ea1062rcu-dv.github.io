@@ -2638,5 +2638,17 @@
     "red": "BM",
     "corresponsal": "LU2CSG",
     "imagen": "qsl/LU7FEK_C7F26D.webp"
+  },
+  {
+    "indicativo": "LU7FEK",
+    "codigo": "548D7E",
+    "modo": "evento",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:58",
+    "pais": "Argentina",
+    "tg": "7229",
+    "red": "BM",
+    "corresponsal": "LU2CSG",
+    "imagen": "qsl/LU7FEK_548D7E.webp"
   }
 ]
