@@ -3706,5 +3706,17 @@
     "red": "BM",
     "corresponsal": "R4HKS",
     "imagen": "qsl/R6OHM_65EDBE.webp"
+  },
+  {
+    "indicativo": "R6OHM",
+    "codigo": "1D2DAB",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "03:52",
+    "pais": "Rusia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "R4HKS",
+    "imagen": "qsl/R6OHM_1D2DAB.webp"
   }
 ]
