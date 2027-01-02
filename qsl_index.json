@@ -3970,5 +3970,17 @@
     "red": "BM",
     "corresponsal": "DM6ME",
     "imagen": "qsl/DD4AD_7FCC8F.webp"
+  },
+  {
+    "indicativo": "DD4AD",
+    "codigo": "352CF4",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:36",
+    "pais": "Alemania",
+    "tg": "26266",
+    "red": "BM",
+    "corresponsal": "DM6ME",
+    "imagen": "qsl/DD4AD_352CF4.webp"
   }
 ]
