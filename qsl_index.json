@@ -4786,5 +4786,17 @@
     "red": "ADN",
     "corresponsal": "YV4YY",
     "imagen": "qsl/EA8ANS_52E4D8.webp"
+  },
+  {
+    "indicativo": "EA8ANS",
+    "codigo": "A85FAD",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:09",
+    "pais": "Canarias",
+    "tg": "734",
+    "red": "ADN",
+    "corresponsal": "YV4YY",
+    "imagen": "qsl/EA8ANS_A85FAD.webp"
   }
 ]
