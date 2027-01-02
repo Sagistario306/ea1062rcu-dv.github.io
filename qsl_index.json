@@ -2770,5 +2770,17 @@
     "red": "BM",
     "corresponsal": "PD7RG",
     "imagen": "qsl/HL2IPB_C17386.webp"
+  },
+  {
+    "indicativo": "N7EIS",
+    "codigo": "2A7EBD",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "KC7FBN",
+    "imagen": "qsl/N7EIS_2A7EBD.webp"
   }
 ]
