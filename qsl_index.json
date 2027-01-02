@@ -3862,5 +3862,17 @@
     "red": "BM",
     "corresponsal": "F4GRM",
     "imagen": "qsl/HS0ZRA_2FA9B8.webp"
+  },
+  {
+    "indicativo": "F4GRM",
+    "codigo": "EC5462",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:14",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "HS0ZRA",
+    "imagen": "qsl/F4GRM_EC5462.webp"
   }
 ]
