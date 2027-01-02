@@ -4834,5 +4834,17 @@
     "red": "BM",
     "corresponsal": "E75HZ",
     "imagen": "qsl/9A4ID_04F8DA.webp"
+  },
+  {
+    "indicativo": "9A4ID",
+    "codigo": "D6E468",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "14:42",
+    "pais": "Croacia",
+    "tg": "21888",
+    "red": "BM",
+    "corresponsal": "E75HZ",
+    "imagen": "qsl/9A4ID_D6E468.webp"
   }
 ]
