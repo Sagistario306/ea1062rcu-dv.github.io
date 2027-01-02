@@ -3634,5 +3634,17 @@
     "red": "BM",
     "corresponsal": "VE5AAS",
     "imagen": "qsl/VK3FTOM_DEE63A.webp"
+  },
+  {
+    "indicativo": "VK3FTOM",
+    "codigo": "6BC7B0",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:02",
+    "pais": "Australia",
+    "tg": "30252",
+    "red": "BM",
+    "corresponsal": "VE5AAS",
+    "imagen": "qsl/VK3FTOM_6BC7B0.webp"
   }
 ]
