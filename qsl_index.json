@@ -2986,5 +2986,17 @@
     "red": "BM",
     "corresponsal": "AB8RG",
     "imagen": "qsl/VE6NS_4F7E22.webp"
+  },
+  {
+    "indicativo": "FK8HM",
+    "codigo": "697F4E",
+    "modo": "mensual",
+    "fecha": "2027-01-01",
+    "hora_utc": "23:45",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "TK4NV",
+    "imagen": "qsl/FK8HM_697F4E.webp"
   }
 ]
