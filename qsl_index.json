@@ -4678,5 +4678,17 @@
     "red": "BM",
     "corresponsal": "ON4ASN",
     "imagen": "qsl/ON4AVV_488A98.webp"
+  },
+  {
+    "indicativo": "E73NMO",
+    "codigo": "54775E",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "12:51",
+    "pais": "Bosnia",
+    "tg": "2501",
+    "red": "BM",
+    "corresponsal": "RZ7RCP",
+    "imagen": "qsl/E73NMO_54775E.webp"
   }
 ]
