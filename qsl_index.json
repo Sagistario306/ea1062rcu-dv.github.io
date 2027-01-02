@@ -3478,5 +3478,17 @@
     "red": "BM",
     "corresponsal": "KC3UUK",
     "imagen": "qsl/VU3ITI_80413E.webp"
+  },
+  {
+    "indicativo": "PY4PQ",
+    "codigo": "0251A8",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:36",
+    "pais": "Brasil",
+    "tg": "724",
+    "red": "BM",
+    "corresponsal": "PY2YES",
+    "imagen": "qsl/PY4PQ_0251A8.webp"
   }
 ]
