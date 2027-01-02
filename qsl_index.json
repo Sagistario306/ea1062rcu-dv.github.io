@@ -3574,5 +3574,17 @@
     "red": "BM",
     "corresponsal": "VU2VAU",
     "imagen": "qsl/VU2OW_B1E0FC.webp"
+  },
+  {
+    "indicativo": "YT3MN",
+    "codigo": "D83BE7",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "01:00",
+    "pais": "Serbia",
+    "tg": "220008",
+    "red": "BM",
+    "corresponsal": "YU7RDS",
+    "imagen": "qsl/YT3MN_D83BE7.webp"
   }
 ]
