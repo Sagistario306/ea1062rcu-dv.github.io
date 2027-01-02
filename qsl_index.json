@@ -4102,5 +4102,17 @@
     "red": "BM",
     "corresponsal": "BV3UJ",
     "imagen": "qsl/VR2JM_F94352.webp"
+  },
+  {
+    "indicativo": "G0TXO",
+    "codigo": "1E4480",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:59",
+    "pais": "Reino Unido",
+    "tg": "2356",
+    "red": "BM",
+    "corresponsal": "VK3MJR",
+    "imagen": "qsl/G0TXO_1E4480.webp"
   }
 ]
