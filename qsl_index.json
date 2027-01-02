@@ -2914,5 +2914,17 @@
     "red": "BM",
     "corresponsal": "BG6LWF",
     "imagen": "qsl/BA7LAW_F34F90.webp"
+  },
+  {
+    "indicativo": "IZ7UJZ",
+    "codigo": "93C2FF",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:03",
+    "pais": "Italia",
+    "tg": "2227145",
+    "red": "BM",
+    "corresponsal": "IZ7FMP",
+    "imagen": "qsl/IZ7UJZ_93C2FF.webp"
   }
 ]
