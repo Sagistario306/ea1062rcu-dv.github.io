@@ -3130,5 +3130,17 @@
     "red": "BM",
     "corresponsal": "EA4BJT",
     "imagen": "qsl/EA1EWV_B82A3B.webp"
+  },
+  {
+    "indicativo": "VE2UMS",
+    "codigo": "7782EA",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:07",
+    "pais": "Canadá",
+    "tg": "302273",
+    "red": "BM",
+    "corresponsal": "VE2LHA",
+    "imagen": "qsl/VE2UMS_7782EA.webp"
   }
 ]
