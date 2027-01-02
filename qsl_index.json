@@ -4414,5 +4414,17 @@
     "red": "BM",
     "corresponsal": "US1GJK",
     "imagen": "qsl/UT0UG_858DEF.webp"
+  },
+  {
+    "indicativo": "UR5VFB",
+    "codigo": "AEA53E",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "09:01",
+    "pais": "Ucrania",
+    "tg": "255",
+    "red": "BM",
+    "corresponsal": "UT0UG",
+    "imagen": "qsl/UR5VFB_AEA53E.webp"
   }
 ]
