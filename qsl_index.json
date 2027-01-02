@@ -2938,5 +2938,17 @@
     "red": "BM",
     "corresponsal": "IZ7FMP",
     "imagen": "qsl/IZ7UJZ_0AA297.webp"
+  },
+  {
+    "indicativo": "IZ7FMP",
+    "codigo": "261C17",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:03",
+    "pais": "Italia",
+    "tg": "2227145",
+    "red": "BM",
+    "corresponsal": "IZ7UJZ",
+    "imagen": "qsl/IZ7FMP_261C17.webp"
   }
 ]
