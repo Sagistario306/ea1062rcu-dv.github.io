@@ -4366,5 +4366,17 @@
     "red": "BM",
     "corresponsal": "OH8MXJ",
     "imagen": "qsl/OH2LIR_55B255.webp"
+  },
+  {
+    "indicativo": "M0RMT",
+    "codigo": "570CBF",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "08:54",
+    "pais": "Reino Unido",
+    "tg": "260",
+    "red": "BM",
+    "corresponsal": "SP3VZM",
+    "imagen": "qsl/M0RMT_570CBF.webp"
   }
 ]
