@@ -3346,5 +3346,17 @@
     "red": "BM",
     "corresponsal": "CD3GYJ",
     "imagen": "qsl/CD3AMJ_39FF33.webp"
+  },
+  {
+    "indicativo": "CD3AMJ",
+    "codigo": "CB2573",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:20",
+    "pais": "Chile",
+    "tg": "730911",
+    "red": "BM",
+    "corresponsal": "CD3GYJ",
+    "imagen": "qsl/CD3AMJ_CB2573.webp"
   }
 ]
