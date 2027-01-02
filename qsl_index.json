@@ -3874,5 +3874,17 @@
     "red": "BM",
     "corresponsal": "HS0ZRA",
     "imagen": "qsl/F4GRM_EC5462.webp"
+  },
+  {
+    "indicativo": "F4GRM",
+    "codigo": "8C6A70",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "06:14",
+    "pais": "Francia",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "HS0ZRA",
+    "imagen": "qsl/F4GRM_8C6A70.webp"
   }
 ]
