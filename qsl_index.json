@@ -2758,5 +2758,17 @@
     "red": "BM",
     "corresponsal": "PD7RG",
     "imagen": "qsl/HL2IPB_9FFE43.webp"
+  },
+  {
+    "indicativo": "HL2IPB",
+    "codigo": "C17386",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:00",
+    "pais": "Corea del Sur",
+    "tg": "450",
+    "red": "BM",
+    "corresponsal": "PD7RG",
+    "imagen": "qsl/HL2IPB_C17386.webp"
   }
 ]
