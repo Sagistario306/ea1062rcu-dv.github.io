@@ -2806,5 +2806,17 @@
     "red": "BM",
     "corresponsal": "K7MHM",
     "imagen": "qsl/N7EBJ_570BB8.webp"
+  },
+  {
+    "indicativo": "N7EBJ",
+    "codigo": "C72FF1",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:01",
+    "pais": "EE.UU.",
+    "tg": "3141",
+    "red": "BM",
+    "corresponsal": "K7MHM",
+    "imagen": "qsl/N7EBJ_C72FF1.webp"
   }
 ]
