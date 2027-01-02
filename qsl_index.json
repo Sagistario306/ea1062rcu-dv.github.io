@@ -4498,5 +4498,17 @@
     "red": "BM",
     "corresponsal": "F4ANU",
     "imagen": "qsl/ON2SLC_B35914.webp"
+  },
+  {
+    "indicativo": "ON2SLC",
+    "codigo": "A3D213",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "10:04",
+    "pais": "Bélgica",
+    "tg": "208",
+    "red": "BM",
+    "corresponsal": "F4ANU",
+    "imagen": "qsl/ON2SLC_A3D213.webp"
   }
 ]
