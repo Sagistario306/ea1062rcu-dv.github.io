@@ -4150,5 +4150,17 @@
     "red": "BM",
     "corresponsal": "TA5DV",
     "imagen": "qsl/TA6RE_062D12.webp"
+  },
+  {
+    "indicativo": "TA5DV",
+    "codigo": "BF14E3",
+    "modo": "mensual",
+    "fecha": "2027-01-02",
+    "hora_utc": "07:25",
+    "pais": "Turquía",
+    "tg": "28642",
+    "red": "BM",
+    "corresponsal": "TA6RE",
+    "imagen": "qsl/TA5DV_BF14E3.webp"
   }
 ]
