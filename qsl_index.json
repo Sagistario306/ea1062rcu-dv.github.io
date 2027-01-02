@@ -3538,5 +3538,17 @@
     "red": "BM",
     "corresponsal": "2E0UKH",
     "imagen": "qsl/M3LUR_F15760.webp"
+  },
+  {
+    "indicativo": "M3LUR",
+    "codigo": "595852",
+    "modo": "evento",
+    "fecha": "2027-01-02",
+    "hora_utc": "00:53",
+    "pais": "Reino Unido",
+    "tg": "3100",
+    "red": "BM",
+    "corresponsal": "2E0UKH",
+    "imagen": "qsl/M3LUR_595852.webp"
   }
 ]
